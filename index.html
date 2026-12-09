@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="content-language" content="es-ES" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <title>Lotería by XivIoT – Comprobar Lotería Nacional, Primitiva y Euromillones</title>
+    <meta
+      name="description"
+      content="Comprueba al instante y sin conexión tus décimos de Lotería Nacional, Primitiva, Bonoloto, Euromillones, El Gordo y EuroDreams de SELAE."
+    />
+    <meta
+      name="keywords"
+      content="comprobar loteria, loteria nacional, la primitiva, bonoloto, euromillones, el gordo de la primitiva, eurodreams, resultados selae, escrutinio, pwa offline, xiviot"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="geo.region" content="ES" />
+    <meta name="theme-color" content="#fafafa" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Lotería" />
+
+    <link rel="canonical" href="https://xiviot.com/loteria/" />
+    <link rel="alternate" hreflang="es-ES" href="https://xiviot.com/loteria/" />
+    <link rel="alternate" hreflang="es" href="https://xiviot.com/loteria/" />
+    <link rel="alternate" hreflang="x-default" href="https://xiviot.com/loteria/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://xiviot.com/loteria/sitemap.xml" />
+
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/png" href="./favicon.png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:url" content="https://xiviot.com/loteria/" />
+    <meta property="og:site_name" content="Lotería by XivIoT" />
+    <meta property="og:title" content="Lotería by XivIoT – Comprobar Lotería Nacional, Primitiva y Euromillones" />
+    <meta
+      property="og:description"
+      content="Comprueba al instante y sin conexión tus décimos de Lotería Nacional, Primitiva, Bonoloto, Euromillones, El Gordo y EuroDreams de SELAE."
+    />
+    <meta property="og:image" content="https://xiviot.com/loteria/og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Lotería by XivIoT – Comprobador oficial offline de sorteos SELAE" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:domain" content="xiviot.com" />
+    <meta name="twitter:url" content="https://xiviot.com/loteria/" />
+    <meta name="twitter:title" content="Lotería by XivIoT – Comprobar Lotería Nacional, Primitiva y Euromillones" />
+    <meta
+      name="twitter:description"
+      content="Comprueba al instante y sin conexión tus décimos de Lotería Nacional, Primitiva, Bonoloto, Euromillones, El Gordo y EuroDreams de SELAE."
+    />
+    <meta name="twitter:image" content="https://xiviot.com/loteria/og-card.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('xiviot_loteria_theme');
+          var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) {
+            document.documentElement.classList.add('dark');
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#0f0f0f');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://xiviot.com/#organization",
+            "name": "XivIoT",
+            "url": "https://xiviot.com/",
+            "sameAs": [
+              "https://xiviot.com/",
+              "https://ko-fi.com/U1D02BMLEE"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://xiviot.com/#website",
+            "url": "https://xiviot.com/",
+            "name": "Suite de aplicaciones by XivIoT",
+            "publisher": {
+              "@id": "https://xiviot.com/#organization"
+            },
+            "inLanguage": "es-ES"
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://xiviot.com/loteria/#webapp",
+            "url": "https://xiviot.com/loteria/",
+            "name": "Lotería by XivIoT",
+            "description": "Aplicación web progresiva (PWA) gratuita y offline para comprobar resultados, premios y escrutinios de Lotería Nacional, La Primitiva, Bonoloto, Euromillones, El Gordo y EuroDreams.",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript",
+            "inLanguage": "es-ES",
+            "isAccessibleForFree": true,
+            "areaServed": {
+              "@type": "Country",
+              "name": "España"
+            },
+            "publisher": {
+              "@id": "https://xiviot.com/#organization"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://xiviot.com/loteria/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Suite de aplicaciones by XivIoT",
+                "item": "https://xiviot.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Lotería by XivIoT",
+                "item": "https://xiviot.com/loteria/"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://xiviot.com/loteria/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Qué sorteos de SELAE puedo comprobar en Lotería by XivIoT?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Puedes comprobar los resultados y premios oficiales de Lotería Nacional (jueves, sábados y sorteos extraordinarios), La Primitiva y El Joker, Bonoloto, Euromillones y El Millón, El Gordo de la Primitiva y EuroDreams."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo se comprueban los décimos de Lotería Nacional?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Introduce tu número de 5 cifras y el número de décimos jugados. El motor calcula automáticamente premios mayores, pedrea, extracciones de 4, 3 y 2 cifras, aproximaciones, centenas y reintegros."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Funciona la aplicación sin conexión a internet?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Lotería by XivIoT es una PWA instalable que guarda en caché los sorteos más recientes y tus boletos en el almacenamiento local del dispositivo para comprobar premios incluso sin cobertura."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-neutral-50 text-neutral-950 dark:bg-[#0f0f0f] dark:text-neutral-100 antialiased">
+    <div id="root">
+      <div class="min-h-screen flex flex-col">
+        <header class="border-b border-neutral-200 dark:border-neutral-800 px-4 py-4">
+          <div class="mx-auto max-w-6xl flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <img
+                src="./assets/aistudio/Gemini_Generated_Image_hwgudohwgudohwgu_b0b93ed6.jpeg"
+                alt="Logo Lotería by XivIoT"
+                width="36"
+                height="36"
+                class="h-9 w-9 rounded-lg object-cover bg-black"
+              />
+              <span class="text-lg font-bold">Lotería by XivIoT</span>
+            </div>
+            <a
+              href="https://xiviot.com/"
+              class="min-h-[44px] inline-flex items-center px-3 py-2 text-sm font-medium underline"
+            >
+              ← Volver a la Suite
+            </a>
+          </div>
+        </header>
+
+        <main class="flex-1 mx-auto max-w-4xl px-4 py-8 space-y-6">
+          <section class="space-y-2">
+            <h1 class="text-2xl font-bold">Comprobar Lotería Nacional, La Primitiva, Bonoloto, Euromillones, El Gordo y EuroDreams</h1>
+            <p class="text-sm text-neutral-600 dark:text-neutral-400">
+              Comprobador rápido, gratuito y 100 % offline para los 6 principales sorteos de Loterías y Apuestas del Estado (SELAE) en España.
+            </p>
+          </section>
+
+          <section class="space-y-2">
+            <h2 class="text-lg font-semibold">Sorteos compatibles</h2>
+            <ul class="list-disc list-inside text-sm space-y-1 text-neutral-700 dark:text-neutral-300">
+              <li><strong>Lotería Nacional:</strong> Premios mayores, extracciones, aproximaciones, centenas, pedrea y reintegros.</li>
+              <li><strong>La Primitiva + El Joker:</strong> Combinación de 6 números, complementario, reintegro y código Joker de 7 cifras.</li>
+              <li><strong>Bonoloto:</strong> Sorteos diarios con 6 números, complementario y reintegro.</li>
+              <li><strong>Euromillones + El Millón:</strong> 5 números, 2 estrellas y comprobación del código de El Millón.</li>
+              <li><strong>El Gordo de la Primitiva:</strong> 5 números y número clave de los domingos.</li>
+              <li><strong>EuroDreams:</strong> 6 números y número Sueño con cálculo de premios vitalicios y categorías menores.</li>
+            </ul>
+          </section>
+
+          <section class="space-y-2">
+            <h2 class="text-lg font-semibold">Guía rápida y preguntas frecuentes</h2>
+            <p class="text-sm text-neutral-700 dark:text-neutral-300">
+              Selecciona el sorteo y la fecha, introduce tu combinación o número de décimo y obtén el desglose inmediato. Puedes guardar tus jugadas habituales en «Mis Boletos» y comprobarlas todas con un solo clic.
+            </p>
+          </section>
+        </main>
+
+        <footer class="border-t border-neutral-200 dark:border-neutral-800 px-4 py-6">
+          <div class="mx-auto max-w-6xl flex flex-wrap items-center justify-between gap-4 text-xs text-neutral-600 dark:text-neutral-400">
+            <p>
+              Los resultados mostrados son meramente informativos. El único documento válido para el cobro de premios es la lista oficial publicada por Loterías y Apuestas del Estado (SELAE).
+            </p>
+            <a href="https://ko-fi.com/U1D02BMLEE" target="_blank" rel="noopener noreferrer" class="font-semibold underline">
+              Donación
+            </a>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

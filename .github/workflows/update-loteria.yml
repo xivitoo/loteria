@@ -1,0 +1,40 @@
+name: Actualizar Resultados Lotería (SELAE)
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Horario invierno (CET = UTC+1) y verano (CEST = UTC+2) para Lotería Nacional (mediodía/tarde) y sorteos nocturnos
+    - cron: '30 12 * * *'
+    - cron: '30 13 * * *'
+    - cron: '45 20 * * *'
+    - cron: '45 21 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update-results:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Descargar y normalizar resultados SELAE
+        run: node scripts/fetch-loteria.mjs
+
+      - name: Confirmar y subir cambios si public/data/resultados.json cambió
+        run: |
+          if git diff --quiet public/data/resultados.json; then
+            echo "Sin cambios en public/data/resultados.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/resultados.json
+          git commit -m "chore(data): actualizar resultados SELAE"
+          git push

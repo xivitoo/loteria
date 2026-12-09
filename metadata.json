@@ -1,0 +1,6 @@
+{
+  "name": "Lotería by XivIoT",
+  "description": "Comprobador offline de Lotería Nacional, La Primitiva, Bonoloto, Euromillones, El Gordo y EuroDreams de SELAE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
