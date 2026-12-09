@@ -19,6 +19,15 @@ const CG_SLUGS = {
   EDMS: 'eurodreams',
 };
 
+const RTVE_SLUGS = {
+  LNAC: 'loteria-nacional',
+  LAPR: 'loteria-primitiva',
+  BONO: 'bonoloto',
+  EMIL: 'euromillones',
+  ELGR: 'gordo-primitiva',
+  EDMS: 'eurodreams',
+};
+
 const BROWSER_HEADERS = {
   'User-Agent':
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
@@ -126,15 +135,28 @@ function extractNumberArray(list, padLen = 0) {
     .filter((val) => val.length > 0);
 }
 
-function stripTags(html) {
-  return String(html ?? '')
-    .replace(/<[^>]+>/g, ' ')
+function decodeBasicEntities(str) {
+  return String(str ?? '')
+    .replace(/&euro;/gi, '€')
     .replace(/&nbsp;/gi, ' ')
+    .replace(/&aacute;/gi, 'á')
+    .replace(/&eacute;/gi, 'é')
+    .replace(/&iacute;/gi, 'í')
+    .replace(/&oacute;/gi, 'ó')
+    .replace(/&uacute;/gi, 'ú')
+    .replace(/&ntilde;/gi, 'ñ')
+    .replace(/&ordm;|&#x00ba;/gi, 'º')
+    .replace(/&ordf;|&#170;|&#x00aa;/gi, 'ª')
+    .replace(/&amp;/gi, '&');
+}
+
+function stripTags(html) {
+  return decodeBasicEntities(String(html ?? '').replace(/<[^>]+>/g, ' '))
     .replace(/\s+/g, ' ')
     .trim();
 }
 
-/* ---------------- SELAE direct normalization ---------------- */
+/* ---------------- SELAE direct & proxy normalization ---------------- */
 
 function normalizeEscrutinioItem(item, index, isLNAC = false) {
   const categoria = Number(item?.categoria ?? item?.orden ?? index + 1) || index + 1;
@@ -342,13 +364,22 @@ function normalizeSelaeCombo(raw, gameId) {
   return {...base, sueno: parsed.sueno ?? null};
 }
 
-async function fetchFromSelae(gameId, fechaInicio, fechaFin) {
-  const url =
+async function fetchFromSelae(gameId, fechaInicio, fechaFin, proxyBaseUrl = '') {
+  const targetUrl =
     `https://www.loteriasyapuestas.es/servicios/buscadorSorteos` +
     `?game_id=${gameId}&celebrados=true` +
     `&fechaInicioInclusiva=${fechaInicio}&fechaFinInclusiva=${fechaFin}`;
 
-  const text = await fetchTextWithRetry(url, BROWSER_HEADERS, 2);
+  const url = proxyBaseUrl
+    ? `${proxyBaseUrl.replace(/\/$/, '')}?url=${encodeURIComponent(targetUrl)}`
+    : targetUrl;
+
+  const headers = {...BROWSER_HEADERS};
+  if (process.env.LOTERIA_PROXY_TOKEN && proxyBaseUrl) {
+    headers['x-proxy-token'] = process.env.LOTERIA_PROXY_TOKEN;
+  }
+
+  const text = await fetchTextWithRetry(url, headers, 2);
   if (!text.trim()) return [];
   const rawDraws = JSON.parse(text);
   if (!Array.isArray(rawDraws)) return [];
@@ -357,7 +388,7 @@ async function fetchFromSelae(gameId, fechaInicio, fechaFin) {
     .map((d) => (gameId === 'LNAC' ? normalizeSelaeLNAC(d) : normalizeSelaeCombo(d, gameId)));
 }
 
-/* ---------------- Fallback parser (combinacionganadora.com) ---------------- */
+/* ---------------- Fallback 1: combinacionganadora.com ---------------- */
 
 function parseSpanishDateBanner(html, slug) {
   const summaryMatch = html.match(
@@ -401,19 +432,14 @@ function parseFirstEscrutinioTable(html, hasWinnersCol) {
 
     const tipo = cells[0];
     let ganadores = 0;
-    let premioStr = cells[cells.length - 1];
+    const premioStr = cells[cells.length - 1];
 
     if (hasWinnersCol && cells.length >= 3) {
       ganadores = Number(cells[1].replace(/\D/g, '')) || 0;
     }
 
     const premio = parseEuroAmount(premioStr);
-    escrutinio.push({
-      categoria: idx + 1,
-      tipo,
-      ganadores,
-      premio,
-    });
+    escrutinio.push({categoria: idx + 1, tipo, ganadores, premio});
   }
   return escrutinio;
 }
@@ -496,7 +522,7 @@ function parseCombinacionGanadoraDraw(html, gameId, slug) {
 
     if (!primerPremio) return null;
     const escrutinio = parseFirstEscrutinioTable(html, false);
-    const reintRow = escrutinio.find((e) => /reintegro/i.test(e.tipo));
+    const reintRow = escrutinio.find((e) => /^reintegro$/i.test(e.tipo));
     const precioDecimo = reintRow && reintRow.premio > 0 ? reintRow.premio : undefined;
 
     return {
@@ -523,7 +549,6 @@ function parseCombinacionGanadoraDraw(html, gameId, slug) {
     };
   }
 
-  // Juegos de combinación (LAPR, BONO, EMIL, ELGR, EDMS)
   const ulMatch = html.match(/<ul\s+class="numbers\s+sexy"[^>]*>([\s\S]*?)<\/ul>/i);
   if (!ulMatch) return null;
 
@@ -636,6 +661,198 @@ async function fetchFromCombinacionGanadora(gameId, cutoffYMD) {
   return draws;
 }
 
+/* ---------------- Fallback 2: rtve.es/loterias/ ---------------- */
+
+function parseRtveEscrutinio(blockHtml) {
+  const tbodyMatch = blockHtml.match(/<table[^>]*>\s*<thead>[\s\S]*?<\/thead>\s*<tbody>([\s\S]*?)<\/tbody>/i);
+  if (!tbodyMatch) return [];
+  const rows = [...tbodyMatch[1].matchAll(/<tr>([\s\S]*?)<\/tr>/gi)];
+  const escrutinio = [];
+
+  for (let idx = 0; idx < rows.length; idx++) {
+    const thMatch = rows[idx][1].match(/<th[^>]*>([\s\S]*?)<\/th>/i);
+    const tdMatches = [...rows[idx][1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map((m) =>
+      stripTags(m[1]),
+    );
+    if (!thMatch || tdMatches.length < 2) continue;
+
+    const tipo = stripTags(thMatch[1]).replace(/\ufffd/g, 'ª');
+    const ganadores = Number(tdMatches[0].replace(/\D/g, '')) || 0;
+    const premio = parseEuroAmount(tdMatches[1]);
+    escrutinio.push({
+      categoria: idx + 1,
+      tipo,
+      ganadores,
+      premio,
+    });
+  }
+  return escrutinio;
+}
+
+function parseRtveDrawBlock(blockHtml, gameId, dateCompact) {
+  const y = dateCompact.slice(0, 4);
+  const m = dateCompact.slice(4, 6);
+  const d = dateCompact.slice(6, 8);
+  const dateYMD = `${y}-${m}-${d}`;
+
+  const idMatch = blockHtml.match(/idsorteo=(\d+)/i);
+  const id_sorteo = idMatch ? idMatch[1] : `rtve-${gameId}-${dateCompact}`;
+
+  const diaMatch = blockHtml.match(/aria-label="Fecha del sorteo:\s*([^,]+),/i);
+  const rawDia = diaMatch ? stripTags(diaMatch[1]) : '';
+  const dia_semana = rawDia ? rawDia.charAt(0).toUpperCase() + rawDia.slice(1) : undefined;
+
+  const escrutinio = parseRtveEscrutinio(blockHtml);
+
+  if (gameId === 'LNAC') {
+    const mainMatch = blockHtml.match(/<main class="mainBox">([\s\S]*?)<\/main>/i);
+    const auxMatch = blockHtml.match(/<section class="auxBox">([\s\S]*?)<\/section>/i);
+
+    let primerPremio = '';
+    let segundoPremio = '';
+    let tercerPremio = '';
+
+    if (mainMatch) {
+      const items = [...mainMatch[1].matchAll(/<li>([\s\S]*?)<\/li>/gi)];
+      for (const item of items) {
+        const label = stripTags(item[1]).toLowerCase();
+        const valMatch = item[1].match(/<strong[^>]*>([^<]+)<\/strong>/i);
+        const num = valMatch ? valMatch[1].replace(/\D/g, '').padStart(5, '0') : '';
+        if (label.includes('primer') && num) primerPremio = num;
+        else if (label.includes('segund') && num) segundoPremio = num;
+        else if (label.includes('tercer') && num) tercerPremio = num;
+      }
+    }
+
+    const reintegros = [];
+    if (auxMatch) {
+      const rMatches = [...auxMatch[1].matchAll(/<abbr[^>]*>R<\/abbr>\s*<strong[^>]*>(\d+)<\/strong>/gi)];
+      for (const rm of rMatches) {
+        reintegros.push(rm[1].slice(-1));
+      }
+    }
+
+    if (!primerPremio) return null;
+    const reintRow = escrutinio.find((e) => /^reintegro$/i.test(e.tipo));
+    const precioDecimo = reintRow && reintRow.premio > 0 ? reintRow.premio : undefined;
+
+    return {
+      id_sorteo,
+      fecha_sorteo: `${dateYMD} 13:00:00`,
+      dia_semana,
+      titulo: dia_semana === 'Jueves' ? 'Sorteo de Jueves' : 'Lotería Nacional',
+      ...(precioDecimo ? {precioDecimo} : {}),
+      primerPremio,
+      segundoPremio,
+      ...(tercerPremio ? {tercerPremio} : {}),
+      cuartosPremios: [],
+      quintosPremios: [],
+      pedrea: [],
+      extraccionesDeCuatroCifras: [],
+      extraccionesDeTresCifras: [],
+      extraccionesDeDosCifras: [],
+      reintegros,
+      escrutinio,
+    };
+  }
+
+  const mainBoxMatch = blockHtml.match(/<main class="mainBox">([\s\S]*?)<\/main>/i);
+  if (!mainBoxMatch) return null;
+
+  const numeros = [...mainBoxMatch[1].matchAll(/<strong[^>]*>(\d+)<\/strong>/gi)]
+    .map((x) => Number(x[1]))
+    .filter((n) => Number.isFinite(n))
+    .sort((a, b) => a - b);
+
+  if (numeros.length === 0) return null;
+
+  const auxBoxMatch = blockHtml.match(/<section class="auxBox">([\s\S]*?)<\/section>/i);
+  const auxHtml = auxBoxMatch ? auxBoxMatch[1] : '';
+
+  const boteMatch = blockHtml.match(/Bote ofrecido:\s*<strong>([^<]+)<\/strong>/i);
+  const boteVal = boteMatch ? parseEuroAmount(stripTags(boteMatch[1])) : 0;
+
+  const xtraMatch = blockHtml.match(/<div class="xtraBox"[^>]*>[\s\S]*?<strong[^>]*>([^<]+)<\/strong>/i);
+  const xtraCode = xtraMatch ? stripTags(xtraMatch[1]).trim() : null;
+
+  const base = {
+    id_sorteo,
+    fecha_sorteo: `${dateYMD} 21:30:00`,
+    dia_semana,
+    ...(boteVal > 0 ? {bote: boteVal} : {}),
+    numeros,
+    escrutinio,
+  };
+
+  if (gameId === 'LAPR' || gameId === 'BONO') {
+    const cMatch = auxHtml.match(/<abbr[^>]*>C<\/abbr>\s*<strong[^>]*>(\d+)<\/strong>/i);
+    const rMatch = auxHtml.match(/<abbr[^>]*>R<\/abbr>\s*<strong[^>]*>(\d+)<\/strong>/i);
+    const complementario = cMatch ? Number(cMatch[1]) : null;
+    const reintegro = rMatch ? Number(rMatch[1]) : null;
+    if (gameId === 'LAPR') {
+      return {
+        ...base,
+        complementario,
+        reintegro,
+        joker: xtraCode ? xtraCode.replace(/\D/g, '').padStart(7, '0') : null,
+      };
+    }
+    return {...base, complementario, reintegro};
+  }
+
+  if (gameId === 'EMIL') {
+    const estrellas = [...auxHtml.matchAll(/<strong[^>]*>(\d+)<\/strong>/gi)]
+      .map((x) => Number(x[1]))
+      .filter((n) => Number.isFinite(n))
+      .sort((a, b) => a - b);
+    return {
+      ...base,
+      estrellas,
+      elMillon: xtraCode ? xtraCode.toUpperCase() : null,
+    };
+  }
+
+  if (gameId === 'ELGR') {
+    const claveMatch = auxHtml.match(/<strong[^>]*>(\d+)<\/strong>/i);
+    return {...base, clave: claveMatch ? Number(claveMatch[1]) : null};
+  }
+
+  const suenoMatch = auxHtml.match(/<strong[^>]*>(\d+)<\/strong>/i);
+  return {...base, sueno: suenoMatch ? Number(suenoMatch[1]) : null};
+}
+
+async function fetchFromRtve(gameId, cutoffYMD) {
+  const slug = RTVE_SLUGS[gameId];
+  const url = `https://www.rtve.es/loterias/${slug}/`;
+  const html = await fetchTextWithRetry(url, HTML_HEADERS, 2);
+
+  const markerRegex = /<li\s+id='([a-z]+_(\d{8}))'\s+class='mbpelem game-assembled[^']*'>/gi;
+  const markers = [...html.matchAll(markerRegex)];
+  const draws = [];
+  const seenDates = new Set();
+
+  for (let i = 0; i < markers.length; i++) {
+    const startIdx = markers[i].index ?? 0;
+    const endIdx = i + 1 < markers.length ? markers[i + 1].index ?? html.length : html.length;
+    const dateCompact = markers[i][2];
+    const dateYMD = `${dateCompact.slice(0, 4)}-${dateCompact.slice(4, 6)}-${dateCompact.slice(6, 8)}`;
+
+    if (dateYMD < cutoffYMD) continue;
+    if (seenDates.has(dateYMD)) continue;
+
+    const blockHtml = html.slice(startIdx, endIdx);
+    const parsed = parseRtveDrawBlock(blockHtml, gameId, dateCompact);
+    if (parsed) {
+      draws.push(parsed);
+      seenDates.add(dateYMD);
+    }
+  }
+
+  return draws;
+}
+
+/* ---------------- Main orchestration ---------------- */
+
 function sortByDateDesc(draws) {
   return [...draws].sort((a, b) =>
     String(b.fecha_sorteo).localeCompare(String(a.fecha_sorteo)),
@@ -665,6 +882,7 @@ async function main() {
   const fechaInicioInclusiva = formatYYYYMMDD(start);
   const fechaFinInclusiva = formatYYYYMMDD(now);
   const cutoffYMD = start.toISOString().slice(0, 10);
+  const proxyUrl = process.env.LOTERIA_PROXY_URL?.trim() ?? '';
 
   const existing = await readExistingDataset();
   const nextDataset = {
@@ -682,15 +900,28 @@ async function main() {
   for (const gameId of GAME_IDS) {
     let draws = [];
 
-    try {
-      draws = await fetchFromSelae(gameId, fechaInicioInclusiva, fechaFinInclusiva);
-      if (draws.length > 0) {
-        console.log(`[${gameId}] ${draws.length} sorteos descargados desde SELAE.`);
+    if (proxyUrl) {
+      try {
+        draws = await fetchFromSelae(gameId, fechaInicioInclusiva, fechaFinInclusiva, proxyUrl);
+        if (draws.length > 0) {
+          console.log(`[${gameId}] ${draws.length} sorteos descargados desde SELAE (proxy).`);
+        }
+      } catch (proxyErr) {
+        console.warn(`[${gameId}] Proxy SELAE no disponible (${proxyErr.message}).`);
       }
-    } catch (selaeError) {
-      console.warn(
-        `[${gameId}] SELAE no accesible (${selaeError.message}); usando fuente alternativa...`,
-      );
+    }
+
+    if (draws.length === 0) {
+      try {
+        draws = await fetchFromSelae(gameId, fechaInicioInclusiva, fechaFinInclusiva);
+        if (draws.length > 0) {
+          console.log(`[${gameId}] ${draws.length} sorteos descargados desde SELAE.`);
+        }
+      } catch (selaeError) {
+        console.warn(
+          `[${gameId}] SELAE no accesible (${selaeError.message}); probando fuentes de respaldo...`,
+        );
+      }
     }
 
     if (draws.length === 0) {
@@ -698,12 +929,25 @@ async function main() {
         draws = await fetchFromCombinacionGanadora(gameId, cutoffYMD);
         if (draws.length > 0) {
           console.log(
-            `[${gameId}] ${draws.length} sorteos descargados desde fuente alternativa.`,
+            `[${gameId}] ${draws.length} sorteos descargados desde Combinación Ganadora.`,
           );
         }
-      } catch (fallbackError) {
+      } catch (cgError) {
+        console.warn(
+          `[${gameId}] Combinación Ganadora no accesible (${cgError.message}); probando RTVE...`,
+        );
+      }
+    }
+
+    if (draws.length === 0) {
+      try {
+        draws = await fetchFromRtve(gameId, cutoffYMD);
+        if (draws.length > 0) {
+          console.log(`[${gameId}] ${draws.length} sorteos descargados desde RTVE.`);
+        }
+      } catch (rtveError) {
         console.error(
-          `[${gameId}] Error en fuente alternativa (${fallbackError.message}); se conservan datos previos.`,
+          `[${gameId}] Error en RTVE (${rtveError.message}); se conservan datos previos.`,
         );
       }
     }

@@ -25,6 +25,9 @@ jobs:
           node-version: '20'
 
       - name: Descargar y normalizar resultados SELAE
+        env:
+          LOTERIA_PROXY_URL: ${{ secrets.LOTERIA_PROXY_URL }}
+          LOTERIA_PROXY_TOKEN: ${{ secrets.LOTERIA_PROXY_TOKEN }}
         run: node scripts/fetch-loteria.mjs
 
       - name: Confirmar y subir cambios si public/data/resultados.json cambió
