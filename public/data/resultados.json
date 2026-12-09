@@ -10,28 +10,135 @@
       "primerPremio": "48291",
       "segundoPremio": "17304",
       "tercerPremio": "82940",
-      "cuartosPremios": ["09412", "63581"],
-      "quintosPremios": ["14029", "55817", "79203", "91046"],
-      "pedrea": ["00412", "12847", "23901", "34510", "51290", "67432", "78120", "89014"],
-      "extraccionesDeCuatroCifras": ["3841", "7290", "9014"],
-      "extraccionesDeTresCifras": ["104", "285", "419", "672", "830"],
-      "extraccionesDeDosCifras": ["14", "29", "47", "63", "88"],
-      "reintegros": ["1", "4", "9"],
+      "cuartosPremios": [
+        "09412",
+        "63581"
+      ],
+      "quintosPremios": [
+        "14029",
+        "55817",
+        "79203",
+        "91046"
+      ],
+      "pedrea": [
+        "00412",
+        "12847",
+        "23901",
+        "34510",
+        "51290",
+        "67432",
+        "78120",
+        "89014"
+      ],
+      "extraccionesDeCuatroCifras": [
+        "3841",
+        "7290",
+        "9014"
+      ],
+      "extraccionesDeTresCifras": [
+        "104",
+        "285",
+        "419",
+        "672",
+        "830"
+      ],
+      "extraccionesDeDosCifras": [
+        "14",
+        "29",
+        "47",
+        "63",
+        "88"
+      ],
+      "reintegros": [
+        "1",
+        "4",
+        "9"
+      ],
       "escrutinio": [
-        { "categoria": 1, "tipo": "1er Premio", "ganadores": 10, "premio": 150000 },
-        { "categoria": 2, "tipo": "2º Premio", "ganadores": 10, "premio": 30000 },
-        { "categoria": 3, "tipo": "3er Premio", "ganadores": 10, "premio": 15000 },
-        { "categoria": 4, "tipo": "4º Premio", "ganadores": 20, "premio": 7500 },
-        { "categoria": 5, "tipo": "5º Premio", "ganadores": 40, "premio": 3750 },
-        { "categoria": 6, "tipo": "Extracción de 4 cifras", "ganadores": 30, "premio": 375 },
-        { "categoria": 7, "tipo": "Extracción de 3 cifras", "ganadores": 500, "premio": 75 },
-        { "categoria": 8, "tipo": "Extracción de 2 cifras", "ganadores": 5000, "premio": 30 },
-        { "categoria": 9, "tipo": "Aproximación 1er Premio", "ganadores": 20, "premio": 2100 },
-        { "categoria": 10, "tipo": "Aproximación 2º Premio", "ganadores": 20, "premio": 1200 },
-        { "categoria": 11, "tipo": "Aproximación 3er Premio", "ganadores": 20, "premio": 622.5 },
-        { "categoria": 12, "tipo": "Centena 1er, 2º y 3er Premio", "ganadores": 2970, "premio": 75 },
-        { "categoria": 13, "tipo": "Pedrea", "ganadores": 8000, "premio": 100 },
-        { "categoria": 14, "tipo": "Reintegro", "ganadores": 300000, "premio": 15 }
+        {
+          "categoria": 1,
+          "tipo": "1er Premio",
+          "ganadores": 10,
+          "premio": 150000
+        },
+        {
+          "categoria": 2,
+          "tipo": "2º Premio",
+          "ganadores": 10,
+          "premio": 30000
+        },
+        {
+          "categoria": 3,
+          "tipo": "3er Premio",
+          "ganadores": 10,
+          "premio": 15000
+        },
+        {
+          "categoria": 4,
+          "tipo": "4º Premio",
+          "ganadores": 20,
+          "premio": 7500
+        },
+        {
+          "categoria": 5,
+          "tipo": "5º Premio",
+          "ganadores": 40,
+          "premio": 3750
+        },
+        {
+          "categoria": 6,
+          "tipo": "Extracción de 4 cifras",
+          "ganadores": 30,
+          "premio": 375
+        },
+        {
+          "categoria": 7,
+          "tipo": "Extracción de 3 cifras",
+          "ganadores": 500,
+          "premio": 75
+        },
+        {
+          "categoria": 8,
+          "tipo": "Extracción de 2 cifras",
+          "ganadores": 5000,
+          "premio": 30
+        },
+        {
+          "categoria": 9,
+          "tipo": "Aproximación 1er Premio",
+          "ganadores": 20,
+          "premio": 2100
+        },
+        {
+          "categoria": 10,
+          "tipo": "Aproximación 2º Premio",
+          "ganadores": 20,
+          "premio": 1200
+        },
+        {
+          "categoria": 11,
+          "tipo": "Aproximación 3er Premio",
+          "ganadores": 20,
+          "premio": 622.5
+        },
+        {
+          "categoria": 12,
+          "tipo": "Centena 1er, 2º y 3er Premio",
+          "ganadores": 2970,
+          "premio": 75
+        },
+        {
+          "categoria": 13,
+          "tipo": "Pedrea",
+          "ganadores": 8000,
+          "premio": 100
+        },
+        {
+          "categoria": 14,
+          "tipo": "Reintegro",
+          "ganadores": 300000,
+          "premio": 15
+        }
       ]
     },
     {
@@ -45,20 +152,84 @@
       "cuartosPremios": [],
       "quintosPremios": [],
       "pedrea": [],
-      "extraccionesDeCuatroCifras": ["4128", "8930"],
-      "extraccionesDeTresCifras": ["192", "345", "508", "774", "901"],
-      "extraccionesDeDosCifras": ["07", "23", "47", "69", "82"],
-      "reintegros": ["7", "2", "5"],
+      "extraccionesDeCuatroCifras": [
+        "4128",
+        "8930"
+      ],
+      "extraccionesDeTresCifras": [
+        "192",
+        "345",
+        "508",
+        "774",
+        "901"
+      ],
+      "extraccionesDeDosCifras": [
+        "07",
+        "23",
+        "47",
+        "69",
+        "82"
+      ],
+      "reintegros": [
+        "7",
+        "2",
+        "5"
+      ],
       "escrutinio": [
-        { "categoria": 1, "tipo": "1er Premio", "ganadores": 6, "premio": 30000 },
-        { "categoria": 2, "tipo": "2º Premio", "ganadores": 6, "premio": 6000 },
-        { "categoria": 3, "tipo": "Extracción de 4 cifras", "ganadores": 20, "premio": 75 },
-        { "categoria": 4, "tipo": "Extracción de 3 cifras", "ganadores": 500, "premio": 15 },
-        { "categoria": 5, "tipo": "Extracción de 2 cifras", "ganadores": 5000, "premio": 6 },
-        { "categoria": 6, "tipo": "Aproximación 1er Premio", "ganadores": 12, "premio": 600 },
-        { "categoria": 7, "tipo": "Aproximación 2º Premio", "ganadores": 12, "premio": 300 },
-        { "categoria": 8, "tipo": "Centena 1er y 2º Premio", "ganadores": 198, "premio": 30 },
-        { "categoria": 9, "tipo": "Reintegro", "ganadores": 300000, "premio": 3 }
+        {
+          "categoria": 1,
+          "tipo": "1er Premio",
+          "ganadores": 6,
+          "premio": 30000
+        },
+        {
+          "categoria": 2,
+          "tipo": "2º Premio",
+          "ganadores": 6,
+          "premio": 6000
+        },
+        {
+          "categoria": 3,
+          "tipo": "Extracción de 4 cifras",
+          "ganadores": 20,
+          "premio": 75
+        },
+        {
+          "categoria": 4,
+          "tipo": "Extracción de 3 cifras",
+          "ganadores": 500,
+          "premio": 15
+        },
+        {
+          "categoria": 5,
+          "tipo": "Extracción de 2 cifras",
+          "ganadores": 5000,
+          "premio": 6
+        },
+        {
+          "categoria": 6,
+          "tipo": "Aproximación 1er Premio",
+          "ganadores": 12,
+          "premio": 600
+        },
+        {
+          "categoria": 7,
+          "tipo": "Aproximación 2º Premio",
+          "ganadores": 12,
+          "premio": 300
+        },
+        {
+          "categoria": 8,
+          "tipo": "Centena 1er y 2º Premio",
+          "ganadores": 198,
+          "premio": 30
+        },
+        {
+          "categoria": 9,
+          "tipo": "Reintegro",
+          "ganadores": 300000,
+          "premio": 3
+        }
       ]
     }
   ],
@@ -68,18 +239,60 @@
       "fecha_sorteo": "2026-12-07 21:30:00",
       "dia_semana": "Lunes",
       "bote": 24500000,
-      "numeros": [6, 14, 27, 33, 39, 41],
+      "numeros": [
+        6,
+        14,
+        27,
+        33,
+        39,
+        41
+      ],
       "complementario": 18,
       "reintegro": 4,
       "joker": "4829105",
       "escrutinio": [
-        { "categoria": 1, "tipo": "Especial (6 + R)", "ganadores": 0, "premio": 0 },
-        { "categoria": 2, "tipo": "1ª (6 aciertos)", "ganadores": 1, "premio": 1420580.4 },
-        { "categoria": 3, "tipo": "2ª (5 + C)", "ganadores": 3, "premio": 76840.25 },
-        { "categoria": 4, "tipo": "3ª (5 aciertos)", "ganadores": 184, "premio": 2740.15 },
-        { "categoria": 5, "tipo": "4ª (4 aciertos)", "ganadores": 11420, "premio": 64.8 },
-        { "categoria": 6, "tipo": "5ª (3 aciertos)", "ganadores": 215340, "premio": 8 },
-        { "categoria": 7, "tipo": "Reintegro", "ganadores": 1284010, "premio": 1 }
+        {
+          "categoria": 1,
+          "tipo": "Especial (6 + R)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "1ª (6 aciertos)",
+          "ganadores": 1,
+          "premio": 1420580.4
+        },
+        {
+          "categoria": 3,
+          "tipo": "2ª (5 + C)",
+          "ganadores": 3,
+          "premio": 76840.25
+        },
+        {
+          "categoria": 4,
+          "tipo": "3ª (5 aciertos)",
+          "ganadores": 184,
+          "premio": 2740.15
+        },
+        {
+          "categoria": 5,
+          "tipo": "4ª (4 aciertos)",
+          "ganadores": 11420,
+          "premio": 64.8
+        },
+        {
+          "categoria": 6,
+          "tipo": "5ª (3 aciertos)",
+          "ganadores": 215340,
+          "premio": 8
+        },
+        {
+          "categoria": 7,
+          "tipo": "Reintegro",
+          "ganadores": 1284010,
+          "premio": 1
+        }
       ]
     },
     {
@@ -87,18 +300,60 @@
       "fecha_sorteo": "2026-12-05 21:30:00",
       "dia_semana": "Sábado",
       "bote": 21000000,
-      "numeros": [3, 11, 19, 28, 36, 48],
+      "numeros": [
+        3,
+        11,
+        19,
+        28,
+        36,
+        48
+      ],
       "complementario": 22,
       "reintegro": 9,
       "joker": "7310492",
       "escrutinio": [
-        { "categoria": 1, "tipo": "Especial (6 + R)", "ganadores": 0, "premio": 0 },
-        { "categoria": 2, "tipo": "1ª (6 aciertos)", "ganadores": 0, "premio": 0 },
-        { "categoria": 3, "tipo": "2ª (5 + C)", "ganadores": 4, "premio": 52190.5 },
-        { "categoria": 4, "tipo": "3ª (5 aciertos)", "ganadores": 162, "premio": 2380.1 },
-        { "categoria": 5, "tipo": "4ª (4 aciertos)", "ganadores": 9840, "premio": 59.4 },
-        { "categoria": 6, "tipo": "5ª (3 aciertos)", "ganadores": 194210, "premio": 8 },
-        { "categoria": 7, "tipo": "Reintegro", "ganadores": 1152030, "premio": 1 }
+        {
+          "categoria": 1,
+          "tipo": "Especial (6 + R)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "1ª (6 aciertos)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 3,
+          "tipo": "2ª (5 + C)",
+          "ganadores": 4,
+          "premio": 52190.5
+        },
+        {
+          "categoria": 4,
+          "tipo": "3ª (5 aciertos)",
+          "ganadores": 162,
+          "premio": 2380.1
+        },
+        {
+          "categoria": 5,
+          "tipo": "4ª (4 aciertos)",
+          "ganadores": 9840,
+          "premio": 59.4
+        },
+        {
+          "categoria": 6,
+          "tipo": "5ª (3 aciertos)",
+          "ganadores": 194210,
+          "premio": 8
+        },
+        {
+          "categoria": 7,
+          "tipo": "Reintegro",
+          "ganadores": 1152030,
+          "premio": 1
+        }
       ]
     }
   ],
@@ -108,16 +363,53 @@
       "fecha_sorteo": "2026-12-08 21:30:00",
       "dia_semana": "Martes",
       "bote": 1800000,
-      "numeros": [2, 9, 17, 24, 38, 45],
+      "numeros": [
+        2,
+        9,
+        17,
+        24,
+        38,
+        45
+      ],
       "complementario": 31,
       "reintegro": 6,
       "escrutinio": [
-        { "categoria": 1, "tipo": "1ª (6 aciertos)", "ganadores": 0, "premio": 0 },
-        { "categoria": 2, "tipo": "2ª (5 + C)", "ganadores": 2, "premio": 84120.75 },
-        { "categoria": 3, "tipo": "3ª (5 aciertos)", "ganadores": 94, "premio": 912.3 },
-        { "categoria": 4, "tipo": "4ª (4 aciertos)", "ganadores": 4812, "premio": 28.1 },
-        { "categoria": 5, "tipo": "5ª (3 aciertos)", "ganadores": 89140, "premio": 4 },
-        { "categoria": 6, "tipo": "Reintegro", "ganadores": 524100, "premio": 0.5 }
+        {
+          "categoria": 1,
+          "tipo": "1ª (6 aciertos)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "2ª (5 + C)",
+          "ganadores": 2,
+          "premio": 84120.75
+        },
+        {
+          "categoria": 3,
+          "tipo": "3ª (5 aciertos)",
+          "ganadores": 94,
+          "premio": 912.3
+        },
+        {
+          "categoria": 4,
+          "tipo": "4ª (4 aciertos)",
+          "ganadores": 4812,
+          "premio": 28.1
+        },
+        {
+          "categoria": 5,
+          "tipo": "5ª (3 aciertos)",
+          "ganadores": 89140,
+          "premio": 4
+        },
+        {
+          "categoria": 6,
+          "tipo": "Reintegro",
+          "ganadores": 524100,
+          "premio": 0.5
+        }
       ]
     },
     {
@@ -125,16 +417,53 @@
       "fecha_sorteo": "2026-12-07 21:30:00",
       "dia_semana": "Lunes",
       "bote": 1300000,
-      "numeros": [5, 13, 21, 29, 34, 49],
+      "numeros": [
+        5,
+        13,
+        21,
+        29,
+        34,
+        49
+      ],
       "complementario": 10,
       "reintegro": 1,
       "escrutinio": [
-        { "categoria": 1, "tipo": "1ª (6 aciertos)", "ganadores": 1, "premio": 942110.2 },
-        { "categoria": 2, "tipo": "2ª (5 + C)", "ganadores": 1, "premio": 124850.4 },
-        { "categoria": 3, "tipo": "3ª (5 aciertos)", "ganadores": 78, "premio": 1054.15 },
-        { "categoria": 4, "tipo": "4ª (4 aciertos)", "ganadores": 4120, "premio": 31.2 },
-        { "categoria": 5, "tipo": "5ª (3 aciertos)", "ganadores": 79400, "premio": 4 },
-        { "categoria": 6, "tipo": "Reintegro", "ganadores": 489200, "premio": 0.5 }
+        {
+          "categoria": 1,
+          "tipo": "1ª (6 aciertos)",
+          "ganadores": 1,
+          "premio": 942110.2
+        },
+        {
+          "categoria": 2,
+          "tipo": "2ª (5 + C)",
+          "ganadores": 1,
+          "premio": 124850.4
+        },
+        {
+          "categoria": 3,
+          "tipo": "3ª (5 aciertos)",
+          "ganadores": 78,
+          "premio": 1054.15
+        },
+        {
+          "categoria": 4,
+          "tipo": "4ª (4 aciertos)",
+          "ganadores": 4120,
+          "premio": 31.2
+        },
+        {
+          "categoria": 5,
+          "tipo": "5ª (3 aciertos)",
+          "ganadores": 79400,
+          "premio": 4
+        },
+        {
+          "categoria": 6,
+          "tipo": "Reintegro",
+          "ganadores": 489200,
+          "premio": 0.5
+        }
       ]
     }
   ],
@@ -144,23 +473,97 @@
       "fecha_sorteo": "2026-12-08 21:00:00",
       "dia_semana": "Martes",
       "bote": 67000000,
-      "numeros": [8, 16, 23, 37, 44],
-      "estrellas": [3, 11],
+      "numeros": [
+        8,
+        16,
+        23,
+        37,
+        44
+      ],
+      "estrellas": [
+        3,
+        11
+      ],
       "elMillon": "KLM48291",
       "escrutinio": [
-        { "categoria": 1, "tipo": "1ª (5 + 2 estrellas)", "ganadores": 0, "premio": 0 },
-        { "categoria": 2, "tipo": "2ª (5 + 1 estrella)", "ganadores": 2, "premio": 318420.15 },
-        { "categoria": 3, "tipo": "3ª (5 + 0 estrellas)", "ganadores": 6, "premio": 24810.6 },
-        { "categoria": 4, "tipo": "4ª (4 + 2 estrellas)", "ganadores": 28, "premio": 1654.8 },
-        { "categoria": 5, "tipo": "5ª (4 + 1 estrella)", "ganadores": 540, "premio": 158.2 },
-        { "categoria": 6, "tipo": "6ª (3 + 2 estrellas)", "ganadores": 1210, "premio": 74.5 },
-        { "categoria": 7, "tipo": "7ª (4 + 0 estrellas)", "ganadores": 1480, "premio": 42.9 },
-        { "categoria": 8, "tipo": "8ª (2 + 2 estrellas)", "ganadores": 18420, "premio": 17.4 },
-        { "categoria": 9, "tipo": "9ª (3 + 1 estrella)", "ganadores": 29100, "premio": 12.1 },
-        { "categoria": 10, "tipo": "10ª (3 + 0 estrellas)", "ganadores": 68410, "premio": 9.8 },
-        { "categoria": 11, "tipo": "11ª (1 + 2 estrellas)", "ganadores": 97320, "premio": 8.4 },
-        { "categoria": 12, "tipo": "12ª (2 + 1 estrella)", "ganadores": 438120, "premio": 6.1 },
-        { "categoria": 13, "tipo": "13ª (2 + 0 estrellas)", "ganadores": 1024800, "premio": 4.2 }
+        {
+          "categoria": 1,
+          "tipo": "1ª (5 + 2 estrellas)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "2ª (5 + 1 estrella)",
+          "ganadores": 2,
+          "premio": 318420.15
+        },
+        {
+          "categoria": 3,
+          "tipo": "3ª (5 + 0 estrellas)",
+          "ganadores": 6,
+          "premio": 24810.6
+        },
+        {
+          "categoria": 4,
+          "tipo": "4ª (4 + 2 estrellas)",
+          "ganadores": 28,
+          "premio": 1654.8
+        },
+        {
+          "categoria": 5,
+          "tipo": "5ª (4 + 1 estrella)",
+          "ganadores": 540,
+          "premio": 158.2
+        },
+        {
+          "categoria": 6,
+          "tipo": "6ª (3 + 2 estrellas)",
+          "ganadores": 1210,
+          "premio": 74.5
+        },
+        {
+          "categoria": 7,
+          "tipo": "7ª (4 + 0 estrellas)",
+          "ganadores": 1480,
+          "premio": 42.9
+        },
+        {
+          "categoria": 8,
+          "tipo": "8ª (2 + 2 estrellas)",
+          "ganadores": 18420,
+          "premio": 17.4
+        },
+        {
+          "categoria": 9,
+          "tipo": "9ª (3 + 1 estrella)",
+          "ganadores": 29100,
+          "premio": 12.1
+        },
+        {
+          "categoria": 10,
+          "tipo": "10ª (3 + 0 estrellas)",
+          "ganadores": 68410,
+          "premio": 9.8
+        },
+        {
+          "categoria": 11,
+          "tipo": "11ª (1 + 2 estrellas)",
+          "ganadores": 97320,
+          "premio": 8.4
+        },
+        {
+          "categoria": 12,
+          "tipo": "12ª (2 + 1 estrella)",
+          "ganadores": 438120,
+          "premio": 6.1
+        },
+        {
+          "categoria": 13,
+          "tipo": "13ª (2 + 0 estrellas)",
+          "ganadores": 1024800,
+          "premio": 4.2
+        }
       ]
     },
     {
@@ -168,23 +571,97 @@
       "fecha_sorteo": "2026-12-04 21:00:00",
       "dia_semana": "Viernes",
       "bote": 54000000,
-      "numeros": [4, 19, 25, 31, 50],
-      "estrellas": [1, 8],
+      "numeros": [
+        4,
+        19,
+        25,
+        31,
+        50
+      ],
+      "estrellas": [
+        1,
+        8
+      ],
       "elMillon": "JXP19304",
       "escrutinio": [
-        { "categoria": 1, "tipo": "1ª (5 + 2 estrellas)", "ganadores": 0, "premio": 0 },
-        { "categoria": 2, "tipo": "2ª (5 + 1 estrella)", "ganadores": 3, "premio": 241890.5 },
-        { "categoria": 3, "tipo": "3ª (5 + 0 estrellas)", "ganadores": 8, "premio": 19420.1 },
-        { "categoria": 4, "tipo": "4ª (4 + 2 estrellas)", "ganadores": 34, "premio": 1412.4 },
-        { "categoria": 5, "tipo": "5ª (4 + 1 estrella)", "ganadores": 612, "premio": 139.5 },
-        { "categoria": 6, "tipo": "6ª (3 + 2 estrellas)", "ganadores": 1390, "premio": 68.2 },
-        { "categoria": 7, "tipo": "7ª (4 + 0 estrellas)", "ganadores": 1620, "premio": 39.4 },
-        { "categoria": 8, "tipo": "8ª (2 + 2 estrellas)", "ganadores": 21300, "premio": 15.8 },
-        { "categoria": 9, "tipo": "9ª (3 + 1 estrella)", "ganadores": 32400, "premio": 11.4 },
-        { "categoria": 10, "tipo": "10ª (3 + 0 estrellas)", "ganadores": 74120, "premio": 9.1 },
-        { "categoria": 11, "tipo": "11ª (1 + 2 estrellas)", "ganadores": 108400, "premio": 7.9 },
-        { "categoria": 12, "tipo": "12ª (2 + 1 estrella)", "ganadores": 489200, "premio": 5.6 },
-        { "categoria": 13, "tipo": "13ª (2 + 0 estrellas)", "ganadores": 1142000, "premio": 3.9 }
+        {
+          "categoria": 1,
+          "tipo": "1ª (5 + 2 estrellas)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "2ª (5 + 1 estrella)",
+          "ganadores": 3,
+          "premio": 241890.5
+        },
+        {
+          "categoria": 3,
+          "tipo": "3ª (5 + 0 estrellas)",
+          "ganadores": 8,
+          "premio": 19420.1
+        },
+        {
+          "categoria": 4,
+          "tipo": "4ª (4 + 2 estrellas)",
+          "ganadores": 34,
+          "premio": 1412.4
+        },
+        {
+          "categoria": 5,
+          "tipo": "5ª (4 + 1 estrella)",
+          "ganadores": 612,
+          "premio": 139.5
+        },
+        {
+          "categoria": 6,
+          "tipo": "6ª (3 + 2 estrellas)",
+          "ganadores": 1390,
+          "premio": 68.2
+        },
+        {
+          "categoria": 7,
+          "tipo": "7ª (4 + 0 estrellas)",
+          "ganadores": 1620,
+          "premio": 39.4
+        },
+        {
+          "categoria": 8,
+          "tipo": "8ª (2 + 2 estrellas)",
+          "ganadores": 21300,
+          "premio": 15.8
+        },
+        {
+          "categoria": 9,
+          "tipo": "9ª (3 + 1 estrella)",
+          "ganadores": 32400,
+          "premio": 11.4
+        },
+        {
+          "categoria": 10,
+          "tipo": "10ª (3 + 0 estrellas)",
+          "ganadores": 74120,
+          "premio": 9.1
+        },
+        {
+          "categoria": 11,
+          "tipo": "11ª (1 + 2 estrellas)",
+          "ganadores": 108400,
+          "premio": 7.9
+        },
+        {
+          "categoria": 12,
+          "tipo": "12ª (2 + 1 estrella)",
+          "ganadores": 489200,
+          "premio": 5.6
+        },
+        {
+          "categoria": 13,
+          "tipo": "13ª (2 + 0 estrellas)",
+          "ganadores": 1142000,
+          "premio": 3.9
+        }
       ]
     }
   ],
@@ -194,18 +671,69 @@
       "fecha_sorteo": "2026-12-06 21:30:00",
       "dia_semana": "Domingo",
       "bote": 11400000,
-      "numeros": [7, 18, 29, 42, 53],
+      "numeros": [
+        7,
+        18,
+        29,
+        42,
+        53
+      ],
       "clave": 5,
       "escrutinio": [
-        { "categoria": 1, "tipo": "1ª (5 + C)", "ganadores": 0, "premio": 0 },
-        { "categoria": 2, "tipo": "2ª (5 + 0)", "ganadores": 1, "premio": 184290.6 },
-        { "categoria": 3, "tipo": "3ª (4 + C)", "ganadores": 18, "premio": 1842.5 },
-        { "categoria": 4, "tipo": "4ª (4 + 0)", "ganadores": 164, "premio": 236.4 },
-        { "categoria": 5, "tipo": "5ª (3 + C)", "ganadores": 890, "premio": 49.8 },
-        { "categoria": 6, "tipo": "6ª (3 + 0)", "ganadores": 8420, "premio": 17.1 },
-        { "categoria": 7, "tipo": "7ª (2 + C)", "ganadores": 14120, "premio": 8.4 },
-        { "categoria": 8, "tipo": "8ª (2 + 0)", "ganadores": 124500, "premio": 3 },
-        { "categoria": 9, "tipo": "Reintegro (0/1 + C)", "ganadores": 342100, "premio": 1.5 }
+        {
+          "categoria": 1,
+          "tipo": "1ª (5 + C)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "2ª (5 + 0)",
+          "ganadores": 1,
+          "premio": 184290.6
+        },
+        {
+          "categoria": 3,
+          "tipo": "3ª (4 + C)",
+          "ganadores": 18,
+          "premio": 1842.5
+        },
+        {
+          "categoria": 4,
+          "tipo": "4ª (4 + 0)",
+          "ganadores": 164,
+          "premio": 236.4
+        },
+        {
+          "categoria": 5,
+          "tipo": "5ª (3 + C)",
+          "ganadores": 890,
+          "premio": 49.8
+        },
+        {
+          "categoria": 6,
+          "tipo": "6ª (3 + 0)",
+          "ganadores": 8420,
+          "premio": 17.1
+        },
+        {
+          "categoria": 7,
+          "tipo": "7ª (2 + C)",
+          "ganadores": 14120,
+          "premio": 8.4
+        },
+        {
+          "categoria": 8,
+          "tipo": "8ª (2 + 0)",
+          "ganadores": 124500,
+          "premio": 3
+        },
+        {
+          "categoria": 9,
+          "tipo": "Reintegro (0/1 + C)",
+          "ganadores": 342100,
+          "premio": 1.5
+        }
       ]
     }
   ],
@@ -215,15 +743,52 @@
       "fecha_sorteo": "2026-12-07 21:00:00",
       "dia_semana": "Lunes",
       "bote": 20000000,
-      "numeros": [4, 11, 20, 26, 35, 40],
+      "numeros": [
+        4,
+        11,
+        20,
+        26,
+        35,
+        40
+      ],
       "sueno": 2,
       "escrutinio": [
-        { "categoria": 1, "tipo": "1ª (6 + Sueño)", "ganadores": 0, "premio": 0 },
-        { "categoria": 2, "tipo": "2ª (6 + 0)", "ganadores": 1, "premio": 120000 },
-        { "categoria": 3, "tipo": "3ª (5 + 0/S)", "ganadores": 48, "premio": 134.8 },
-        { "categoria": 4, "tipo": "4ª (4 + 0/S)", "ganadores": 2410, "premio": 44.2 },
-        { "categoria": 5, "tipo": "5ª (3 + 0/S)", "ganadores": 39420, "premio": 5.9 },
-        { "categoria": 6, "tipo": "6ª (2 + 0/S)", "ganadores": 284100, "premio": 2.5 }
+        {
+          "categoria": 1,
+          "tipo": "1ª (6 + Sueño)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "2ª (6 + 0)",
+          "ganadores": 1,
+          "premio": 120000
+        },
+        {
+          "categoria": 3,
+          "tipo": "3ª (5 + 0/S)",
+          "ganadores": 48,
+          "premio": 134.8
+        },
+        {
+          "categoria": 4,
+          "tipo": "4ª (4 + 0/S)",
+          "ganadores": 2410,
+          "premio": 44.2
+        },
+        {
+          "categoria": 5,
+          "tipo": "5ª (3 + 0/S)",
+          "ganadores": 39420,
+          "premio": 5.9
+        },
+        {
+          "categoria": 6,
+          "tipo": "6ª (2 + 0/S)",
+          "ganadores": 284100,
+          "premio": 2.5
+        }
       ]
     }
   ]
