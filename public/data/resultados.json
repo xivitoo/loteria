@@ -1,6 +1,117 @@
 {
-  "ultimaActualizacion": "2026-12-10T09:57:47.509Z",
+  "ultimaActualizacion": "2026-12-11T06:00:41.110Z",
   "LNAC": [
+    {
+      "id_sorteo": "cg-LNAC-2026-12-10",
+      "fecha_sorteo": "2026-12-10 13:00:00",
+      "dia_semana": "Jueves",
+      "titulo": "Sorteo de Jueves",
+      "precioDecimo": 3,
+      "primerPremio": "88050",
+      "segundoPremio": "18952",
+      "cuartosPremios": [],
+      "quintosPremios": [],
+      "pedrea": [],
+      "extraccionesDeCuatroCifras": [
+        "1154",
+        "5371",
+        "8123",
+        "8246"
+      ],
+      "extraccionesDeTresCifras": [
+        "008",
+        "065",
+        "271",
+        "286",
+        "522",
+        "665",
+        "704"
+      ],
+      "extraccionesDeDosCifras": [
+        "26",
+        "39",
+        "39",
+        "48",
+        "53",
+        "56",
+        "59",
+        "62",
+        "68"
+      ],
+      "reintegros": [
+        "0",
+        "2",
+        "8"
+      ],
+      "escrutinio": [
+        {
+          "categoria": 1,
+          "tipo": "Primer premio",
+          "ganadores": 0,
+          "premio": 30000
+        },
+        {
+          "categoria": 2,
+          "tipo": "Reintegro",
+          "ganadores": 0,
+          "premio": 3
+        },
+        {
+          "categoria": 3,
+          "tipo": "Dos últimas cifras del 1º premio",
+          "ganadores": 0,
+          "premio": 6
+        },
+        {
+          "categoria": 4,
+          "tipo": "Tres últimas cifras del 1º premio",
+          "ganadores": 0,
+          "premio": 15
+        },
+        {
+          "categoria": 5,
+          "tipo": "Centena del primer premio",
+          "ganadores": 0,
+          "premio": 30
+        },
+        {
+          "categoria": 6,
+          "tipo": "Anterior y posterior al 1º premio",
+          "ganadores": 0,
+          "premio": 1200
+        },
+        {
+          "categoria": 7,
+          "tipo": "Segundo premio",
+          "ganadores": 0,
+          "premio": 6003
+        },
+        {
+          "categoria": 8,
+          "tipo": "Centena del 2º premio",
+          "ganadores": 0,
+          "premio": 15
+        },
+        {
+          "categoria": 9,
+          "tipo": "4 últimas cifras",
+          "ganadores": 0,
+          "premio": 75
+        },
+        {
+          "categoria": 10,
+          "tipo": "3 últimas cifras",
+          "ganadores": 0,
+          "premio": 15
+        },
+        {
+          "categoria": 11,
+          "tipo": "2 últimas cifras",
+          "ganadores": 0,
+          "premio": 6
+        }
+      ]
+    },
     {
       "id_sorteo": "cg-LNAC-2026-12-05",
       "fecha_sorteo": "2026-12-05 13:00:00",
@@ -915,6 +1026,67 @@
   ],
   "LAPR": [
     {
+      "id_sorteo": "cg-LAPR-2026-12-10",
+      "fecha_sorteo": "2026-12-10 21:30:00",
+      "dia_semana": "Jueves",
+      "bote": 13800000,
+      "numeros": [
+        2,
+        11,
+        16,
+        27,
+        45,
+        48
+      ],
+      "escrutinio": [
+        {
+          "categoria": 1,
+          "tipo": "Especial (6+R)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "1 (6)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 3,
+          "tipo": "2 (5+C)",
+          "ganadores": 2,
+          "premio": 96002.05
+        },
+        {
+          "categoria": 4,
+          "tipo": "3 (5)",
+          "ganadores": 162,
+          "premio": 2172.89
+        },
+        {
+          "categoria": 5,
+          "tipo": "4 (4)",
+          "ganadores": 10017,
+          "premio": 51.11
+        },
+        {
+          "categoria": 6,
+          "tipo": "5 (3)",
+          "ganadores": 178329,
+          "premio": 8
+        },
+        {
+          "categoria": 7,
+          "tipo": "Reintegro",
+          "ganadores": 986801,
+          "premio": 1
+        }
+      ],
+      "complementario": 21,
+      "reintegro": 2,
+      "joker": "6082502"
+    },
+    {
       "id_sorteo": "cg-LAPR-2026-12-07",
       "fecha_sorteo": "2026-12-07 21:30:00",
       "dia_semana": "Lunes",
@@ -1647,6 +1819,60 @@
     }
   ],
   "BONO": [
+    {
+      "id_sorteo": "cg-BONO-2026-12-10",
+      "fecha_sorteo": "2026-12-10 21:30:00",
+      "dia_semana": "Jueves",
+      "bote": 700000,
+      "numeros": [
+        1,
+        3,
+        4,
+        12,
+        25,
+        31
+      ],
+      "escrutinio": [
+        {
+          "categoria": 1,
+          "tipo": "1 (6)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "2 (5+C)",
+          "ganadores": 3,
+          "premio": 46007.36
+        },
+        {
+          "categoria": 3,
+          "tipo": "3 (5)",
+          "ganadores": 130,
+          "premio": 530.85
+        },
+        {
+          "categoria": 4,
+          "tipo": "4 (4)",
+          "ganadores": 5836,
+          "premio": 17.74
+        },
+        {
+          "categoria": 5,
+          "tipo": "5 (3)",
+          "ganadores": 97890,
+          "premio": 4
+        },
+        {
+          "categoria": 6,
+          "tipo": "Reintegro",
+          "ganadores": 481351,
+          "premio": 0.5
+        }
+      ],
+      "complementario": 40,
+      "reintegro": 9
+    },
     {
       "id_sorteo": "cg-BONO-2026-12-09",
       "fecha_sorteo": "2026-12-09 21:30:00",
@@ -2452,60 +2678,6 @@
       ],
       "complementario": 46,
       "reintegro": 0
-    },
-    {
-      "id_sorteo": "cg-BONO-2026-11-24",
-      "fecha_sorteo": "2026-11-24 21:30:00",
-      "dia_semana": "Martes",
-      "bote": 1300000,
-      "numeros": [
-        9,
-        13,
-        34,
-        36,
-        37,
-        44
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1 (6)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2 (5+C)",
-          "ganadores": 2,
-          "premio": 79940.5
-        },
-        {
-          "categoria": 3,
-          "tipo": "3 (5)",
-          "ganadores": 99,
-          "premio": 807.48
-        },
-        {
-          "categoria": 4,
-          "tipo": "4 (4)",
-          "ganadores": 4716,
-          "premio": 25.43
-        },
-        {
-          "categoria": 5,
-          "tipo": "5 (3)",
-          "ganadores": 89441,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 513834,
-          "premio": 0.5
-        }
-      ],
-      "complementario": 27,
-      "reintegro": 4
     }
   ],
   "EMIL": [
@@ -3292,104 +3464,6 @@
         12
       ],
       "elMillon": "HJV00197"
-    },
-    {
-      "id_sorteo": "cg-EMIL-2026-11-10",
-      "fecha_sorteo": "2026-11-10 21:30:00",
-      "dia_semana": "Martes",
-      "bote": 141000000,
-      "numeros": [
-        15,
-        18,
-        31,
-        37,
-        41
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1 (5+2)",
-          "ganadores": 1,
-          "premio": 141899445
-        },
-        {
-          "categoria": 2,
-          "tipo": "2 (5+1)",
-          "ganadores": 2,
-          "premio": 369732.75
-        },
-        {
-          "categoria": 3,
-          "tipo": "3 (5+0)",
-          "ganadores": 3,
-          "premio": 57608.42
-        },
-        {
-          "categoria": 4,
-          "tipo": "4 (4+2)",
-          "ganadores": 32,
-          "premio": 1682.21
-        },
-        {
-          "categoria": 5,
-          "tipo": "5 (4+1)",
-          "ganadores": 733,
-          "premio": 135.28
-        },
-        {
-          "categoria": 6,
-          "tipo": "6 (3+2)",
-          "ganadores": 1479,
-          "premio": 70.88
-        },
-        {
-          "categoria": 7,
-          "tipo": "7 (4+0)",
-          "ganadores": 1541,
-          "premio": 47.8
-        },
-        {
-          "categoria": 8,
-          "tipo": "8 (2+2)",
-          "ganadores": 23501,
-          "premio": 15.67
-        },
-        {
-          "categoria": 9,
-          "tipo": "9 (3+1)",
-          "ganadores": 32343,
-          "premio": 12.7
-        },
-        {
-          "categoria": 10,
-          "tipo": "10 (3+0)",
-          "ganadores": 72258,
-          "premio": 10.59
-        },
-        {
-          "categoria": 11,
-          "tipo": "11 (1+2)",
-          "ganadores": 130007,
-          "premio": 7.13
-        },
-        {
-          "categoria": 12,
-          "tipo": "12 (2+1)",
-          "ganadores": 488308,
-          "premio": 5.98
-        },
-        {
-          "categoria": 13,
-          "tipo": "13 (2+0)",
-          "ganadores": 1091588,
-          "premio": 4.31
-        }
-      ],
-      "estrellas": [
-        1,
-        5
-      ],
-      "elMillon": "HJL03816"
     }
   ],
   "ELGR": [
@@ -3675,6 +3749,58 @@
     }
   ],
   "EDMS": [
+    {
+      "id_sorteo": "cg-EDMS-2026-12-10",
+      "fecha_sorteo": "2026-12-10 21:30:00",
+      "dia_semana": "Jueves",
+      "numeros": [
+        10,
+        15,
+        21,
+        22,
+        36,
+        39
+      ],
+      "escrutinio": [
+        {
+          "categoria": 1,
+          "tipo": "1 (6 + 1)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "2 (6 + 0)",
+          "ganadores": 1,
+          "premio": 120000
+        },
+        {
+          "categoria": 3,
+          "tipo": "3 (5 + 0)",
+          "ganadores": 105,
+          "premio": 611.25
+        },
+        {
+          "categoria": 4,
+          "tipo": "4 (4 + 0)",
+          "ganadores": 4343,
+          "premio": 41.43
+        },
+        {
+          "categoria": 5,
+          "tipo": "5 (3 + 0)",
+          "ganadores": 66353,
+          "premio": 5.69
+        },
+        {
+          "categoria": 6,
+          "tipo": "6 (2 + 0)",
+          "ganadores": 408046,
+          "premio": 2.5
+        }
+      ],
+      "sueno": 4
+    },
     {
       "id_sorteo": "cg-EDMS-2026-12-07",
       "fecha_sorteo": "2026-12-07 21:30:00",
