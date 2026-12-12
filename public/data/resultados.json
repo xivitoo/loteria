@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-11T11:09:29.938Z",
+  "ultimaActualizacion": "2026-12-12T05:59:28.772Z",
   "LNAC": [
     {
       "id_sorteo": "cg-LNAC-2026-12-10",
@@ -1820,6 +1820,60 @@
   ],
   "BONO": [
     {
+      "id_sorteo": "cg-BONO-2026-12-11",
+      "fecha_sorteo": "2026-12-11 21:30:00",
+      "dia_semana": "Viernes",
+      "bote": 1000000,
+      "numeros": [
+        10,
+        17,
+        22,
+        30,
+        37,
+        47
+      ],
+      "escrutinio": [
+        {
+          "categoria": 1,
+          "tipo": "1 (6)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "2 (5+C)",
+          "ganadores": 3,
+          "premio": 55234.71
+        },
+        {
+          "categoria": 3,
+          "tipo": "3 (5)",
+          "ganadores": 97,
+          "premio": 854.15
+        },
+        {
+          "categoria": 4,
+          "tipo": "4 (4)",
+          "ganadores": 5142,
+          "premio": 24.17
+        },
+        {
+          "categoria": 5,
+          "tipo": "5 (3)",
+          "ganadores": 97196,
+          "premio": 4
+        },
+        {
+          "categoria": 6,
+          "tipo": "Reintegro",
+          "ganadores": 541327,
+          "premio": 0.5
+        }
+      ],
+      "complementario": 16,
+      "reintegro": 6
+    },
+    {
       "id_sorteo": "cg-BONO-2026-12-10",
       "fecha_sorteo": "2026-12-10 21:30:00",
       "dia_semana": "Jueves",
@@ -2624,63 +2678,107 @@
       ],
       "complementario": 24,
       "reintegro": 0
-    },
+    }
+  ],
+  "EMIL": [
     {
-      "id_sorteo": "cg-BONO-2026-11-25",
-      "fecha_sorteo": "2026-11-25 21:30:00",
-      "dia_semana": "Miércoles",
-      "bote": 1800000,
+      "id_sorteo": "cg-EMIL-2026-12-11",
+      "fecha_sorteo": "2026-12-11 21:30:00",
+      "dia_semana": "Viernes",
+      "bote": 157000000,
       "numeros": [
-        1,
-        2,
-        13,
-        35,
-        39,
-        41
+        22,
+        25,
+        32,
+        37,
+        39
       ],
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1 (6)",
+          "tipo": "1 (5+2)",
           "ganadores": 1,
-          "premio": 2008996.62
+          "premio": 157606502
         },
         {
           "categoria": 2,
-          "tipo": "2 (5+C)",
-          "ganadores": 2,
-          "premio": 94232.45
+          "tipo": "2 (5+1)",
+          "ganadores": 4,
+          "premio": 246297.05
         },
         {
           "categoria": 3,
-          "tipo": "3 (5)",
-          "ganadores": 93,
-          "premio": 1013.25
+          "tipo": "3 (5+0)",
+          "ganadores": 5,
+          "premio": 46050.94
         },
         {
           "categoria": 4,
-          "tipo": "4 (4)",
-          "ganadores": 4768,
-          "premio": 29.65
+          "tipo": "4 (4+2)",
+          "ganadores": 48,
+          "premio": 1494.14
         },
         {
           "categoria": 5,
-          "tipo": "5 (3)",
-          "ganadores": 94153,
-          "premio": 4
+          "tipo": "5 (4+1)",
+          "ganadores": 984,
+          "premio": 134.26
         },
         {
           "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 583239,
-          "premio": 0.5
+          "tipo": "6 (3+2)",
+          "ganadores": 2069,
+          "premio": 67.5
+        },
+        {
+          "categoria": 7,
+          "tipo": "7 (4+0)",
+          "ganadores": 2017,
+          "premio": 48.66
+        },
+        {
+          "categoria": 8,
+          "tipo": "8 (2+2)",
+          "ganadores": 30607,
+          "premio": 16.03
+        },
+        {
+          "categoria": 9,
+          "tipo": "9 (3+1)",
+          "ganadores": 44515,
+          "premio": 12.3
+        },
+        {
+          "categoria": 10,
+          "tipo": "10 (3+0)",
+          "ganadores": 93527,
+          "premio": 10.9
+        },
+        {
+          "categoria": 11,
+          "tipo": "11 (1+2)",
+          "ganadores": 168254,
+          "premio": 7.34
+        },
+        {
+          "categoria": 12,
+          "tipo": "12 (2+1)",
+          "ganadores": 682867,
+          "premio": 5.69
+        },
+        {
+          "categoria": 13,
+          "tipo": "13 (2+0)",
+          "ganadores": 1420182,
+          "premio": 4.41
         }
       ],
-      "complementario": 46,
-      "reintegro": 0
-    }
-  ],
-  "EMIL": [
+      "estrellas": [
+        3,
+        4
+      ],
+      "elMillon": "JFG74726"
+    },
     {
       "id_sorteo": "cg-EMIL-2026-12-08",
       "fecha_sorteo": "2026-12-08 21:30:00",
