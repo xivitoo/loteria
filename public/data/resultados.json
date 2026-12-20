@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-20T17:53:37.819Z",
+  "ultimaActualizacion": "2026-12-20T23:50:39.253Z",
   "LNAC": [
     {
       "id_sorteo": "cg-LNAC-2026-12-17",
@@ -1710,6 +1710,60 @@
   ],
   "BONO": [
     {
+      "id_sorteo": "cg-BONO-2026-12-20",
+      "fecha_sorteo": "2026-12-20 21:30:00",
+      "dia_semana": "Domingo",
+      "bote": 2000000,
+      "numeros": [
+        18,
+        25,
+        27,
+        28,
+        32,
+        34
+      ],
+      "escrutinio": [
+        {
+          "categoria": 1,
+          "tipo": "1 (6)",
+          "ganadores": 1,
+          "premio": 2102578.68
+        },
+        {
+          "categoria": 2,
+          "tipo": "2 (5+C)",
+          "ganadores": 2,
+          "premio": 72902.06
+        },
+        {
+          "categoria": 3,
+          "tipo": "3 (5)",
+          "ganadores": 88,
+          "premio": 828.43
+        },
+        {
+          "categoria": 4,
+          "tipo": "4 (4)",
+          "ganadores": 4156,
+          "premio": 26.31
+        },
+        {
+          "categoria": 5,
+          "tipo": "5 (3)",
+          "ganadores": 77785,
+          "premio": 4
+        },
+        {
+          "categoria": 6,
+          "tipo": "Reintegro",
+          "ganadores": 460736,
+          "premio": 0.5
+        }
+      ],
+      "complementario": 5,
+      "reintegro": 4
+    },
+    {
       "id_sorteo": "cg-BONO-2026-12-19",
       "fecha_sorteo": "2026-12-19 21:30:00",
       "dia_semana": "Sábado",
@@ -2509,60 +2563,6 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 593091,
-          "premio": 0.5
-        }
-      ],
-      "complementario": 27,
-      "reintegro": 8
-    },
-    {
-      "id_sorteo": "cg-BONO-2026-12-04",
-      "fecha_sorteo": "2026-12-04 21:30:00",
-      "dia_semana": "Viernes",
-      "bote": 2400000,
-      "numeros": [
-        8,
-        16,
-        24,
-        25,
-        30,
-        35
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1 (6)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2 (5+C)",
-          "ganadores": 1,
-          "premio": 193116.84
-        },
-        {
-          "categoria": 3,
-          "tipo": "3 (5)",
-          "ganadores": 104,
-          "premio": 928.45
-        },
-        {
-          "categoria": 4,
-          "tipo": "4 (4)",
-          "ganadores": 6175,
-          "premio": 23.46
-        },
-        {
-          "categoria": 5,
-          "tipo": "5 (3)",
-          "ganadores": 111588,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 630350,
           "premio": 0.5
         }
       ],
@@ -3455,6 +3455,76 @@
     }
   ],
   "ELGR": [
+    {
+      "id_sorteo": "cg-ELGR-2026-12-20",
+      "fecha_sorteo": "2026-12-20 21:30:00",
+      "dia_semana": "Domingo",
+      "bote": 25900000,
+      "numeros": [
+        19,
+        30,
+        35,
+        46,
+        51
+      ],
+      "escrutinio": [
+        {
+          "categoria": 1,
+          "tipo": "1 (5+C)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "2 (5)",
+          "ganadores": 1,
+          "premio": 210865.58
+        },
+        {
+          "categoria": 3,
+          "tipo": "3 (4+C)",
+          "ganadores": 24,
+          "premio": 1597.47
+        },
+        {
+          "categoria": 4,
+          "tipo": "4 (4)",
+          "ganadores": 170,
+          "premio": 263.11
+        },
+        {
+          "categoria": 5,
+          "tipo": "5 (3+C)",
+          "ganadores": 1105,
+          "premio": 46.26
+        },
+        {
+          "categoria": 6,
+          "tipo": "6 (3)",
+          "ganadores": 8460,
+          "premio": 19.64
+        },
+        {
+          "categoria": 7,
+          "tipo": "7 (2+C)",
+          "ganadores": 18172,
+          "premio": 7.03
+        },
+        {
+          "categoria": 8,
+          "tipo": "8 (2)",
+          "ganadores": 143356,
+          "premio": 3
+        },
+        {
+          "categoria": 9,
+          "tipo": "Clave",
+          "ganadores": 354516,
+          "premio": 1.5
+        }
+      ],
+      "clave": 5
+    },
     {
       "id_sorteo": "cg-ELGR-2026-12-13",
       "fecha_sorteo": "2026-12-13 21:30:00",
