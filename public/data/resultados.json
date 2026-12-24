@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-24T19:01:54.205Z",
+  "ultimaActualizacion": "2026-12-24T19:38:27.996Z",
   "LNAC": [
     {
       "id_sorteo": "cg-LNAC-2026-12-24",
@@ -934,80 +934,38 @@
         {
           "categoria": 2,
           "tipo": "1 (6)",
-          "ganadores": 0,
-          "premio": 0
+          "ganadores": 5,
+          "premio": 201819.63
         },
         {
           "categoria": 3,
           "tipo": "2 (5+C)",
-          "ganadores": 0,
-          "premio": 0
+          "ganadores": 4,
+          "premio": 40909.39
         },
         {
           "categoria": 4,
           "tipo": "3 (5)",
-          "ganadores": 0,
-          "premio": 0
+          "ganadores": 380,
+          "premio": 789.48
         },
         {
           "categoria": 5,
           "tipo": "4 (4)",
-          "ganadores": 0,
-          "premio": 0
+          "ganadores": 16649,
+          "premio": 26.21
         },
         {
           "categoria": 6,
           "tipo": "5 (3)",
-          "ganadores": 0,
-          "premio": 0
+          "ganadores": 268986,
+          "premio": 8
         },
         {
           "categoria": 7,
           "tipo": "Reintegro",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 8,
-          "tipo": "1ª Categoria (7 cifras)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 9,
-          "tipo": "2ª Categoría (6 últimas cifras)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 10,
-          "tipo": "3ª Categoría (5 últimas cifras)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 11,
-          "tipo": "4ª Categoría (4 últimas cifras)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 12,
-          "tipo": "5ª Categoría (3 últimas cifras)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 13,
-          "tipo": "6ª Categoría (2 últimas cifras)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 14,
-          "tipo": "7ª Categoría (1ª y última cifra)",
-          "ganadores": 0,
-          "premio": 0
+          "ganadores": 1214947,
+          "premio": 1
         }
       ],
       "complementario": 47,
