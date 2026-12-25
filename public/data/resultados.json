@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-24T19:38:27.996Z",
+  "ultimaActualizacion": "2026-12-25T00:45:14.254Z",
   "LNAC": [
     {
       "id_sorteo": "cg-LNAC-2026-12-24",
@@ -3351,104 +3351,6 @@
         9
       ],
       "elMillon": "HRF32442"
-    },
-    {
-      "id_sorteo": "cg-EMIL-2026-11-24",
-      "fecha_sorteo": "2026-11-24 21:30:00",
-      "dia_semana": "Martes",
-      "bote": 46000000,
-      "numeros": [
-        3,
-        5,
-        37,
-        44,
-        49
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1 (5+2)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2 (5+1)",
-          "ganadores": 1,
-          "premio": 486463.07
-        },
-        {
-          "categoria": 3,
-          "tipo": "3 (5+0)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 4,
-          "tipo": "4 (4+2)",
-          "ganadores": 10,
-          "premio": 14910.75
-        },
-        {
-          "categoria": 5,
-          "tipo": "5 (4+1)",
-          "ganadores": 445,
-          "premio": 146.59
-        },
-        {
-          "categoria": 6,
-          "tipo": "6 (3+2)",
-          "ganadores": 938,
-          "premio": 73.52
-        },
-        {
-          "categoria": 7,
-          "tipo": "7 (4+0)",
-          "ganadores": 950,
-          "premio": 51.01
-        },
-        {
-          "categoria": 8,
-          "tipo": "8 (2+2)",
-          "ganadores": 15494,
-          "premio": 15.64
-        },
-        {
-          "categoria": 9,
-          "tipo": "9 (3+1)",
-          "ganadores": 22109,
-          "premio": 12.22
-        },
-        {
-          "categoria": 10,
-          "tipo": "10 (3+0)",
-          "ganadores": 46120,
-          "premio": 10.91
-        },
-        {
-          "categoria": 11,
-          "tipo": "11 (1+2)",
-          "ganadores": 87334,
-          "premio": 6.98
-        },
-        {
-          "categoria": 12,
-          "tipo": "12 (2+1)",
-          "ganadores": 350188,
-          "premio": 5.48
-        },
-        {
-          "categoria": 13,
-          "tipo": "13 (2+0)",
-          "ganadores": 716665,
-          "premio": 4.31
-        }
-      ],
-      "estrellas": [
-        5,
-        6
-      ],
-      "elMillon": "HRP50707"
     }
   ],
   "ELGR": [
@@ -3735,7 +3637,59 @@
   ],
   "EDMS": [
     {
-      "id_sorteo": "1332314102",
+      "id_sorteo": "cg-EDMS-2026-12-24",
+      "fecha_sorteo": "2026-12-24 21:30:00",
+      "dia_semana": "Jueves",
+      "numeros": [
+        1,
+        12,
+        13,
+        23,
+        32,
+        40
+      ],
+      "escrutinio": [
+        {
+          "categoria": 1,
+          "tipo": "1 (6 + 1)",
+          "ganadores": 0,
+          "premio": 0
+        },
+        {
+          "categoria": 2,
+          "tipo": "2 (6 + 0)",
+          "ganadores": 1,
+          "premio": 120000
+        },
+        {
+          "categoria": 3,
+          "tipo": "3 (5 + 0)",
+          "ganadores": 132,
+          "premio": 463.26
+        },
+        {
+          "categoria": 4,
+          "tipo": "4 (4 + 0)",
+          "ganadores": 5451,
+          "premio": 31.45
+        },
+        {
+          "categoria": 5,
+          "tipo": "5 (3 + 0)",
+          "ganadores": 73515,
+          "premio": 4.9
+        },
+        {
+          "categoria": 6,
+          "tipo": "6 (2 + 0)",
+          "ganadores": 430386,
+          "premio": 2.5
+        }
+      ],
+      "sueno": 1
+    },
+    {
+      "id_sorteo": "cg-EDMS-2026-12-21",
       "fecha_sorteo": "2026-12-21 21:30:00",
       "dia_semana": "Lunes",
       "numeros": [
@@ -3749,45 +3703,45 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª 6 + 1",
+          "tipo": "1 (6 + 1)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª 6 + 0",
+          "tipo": "2 (6 + 0)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 3,
-          "tipo": "3ª 5 + 0/1",
-          "ganadores": 27,
-          "premio": 507
+          "tipo": "3 (5 + 0)",
+          "ganadores": 118,
+          "premio": 507.65
         },
         {
           "categoria": 4,
-          "tipo": "4ª 4 + 0/1",
-          "ganadores": 898,
-          "premio": 42
+          "tipo": "4 (4 + 0)",
+          "ganadores": 3996,
+          "premio": 42.02
         },
         {
           "categoria": 5,
-          "tipo": "5ª 3 + 0/1",
-          "ganadores": 14088,
-          "premio": 5
+          "tipo": "5 (3 + 0)",
+          "ganadores": 59469,
+          "premio": 5.93
         },
         {
           "categoria": 6,
-          "tipo": "6ª 2 + 0/1",
-          "ganadores": 86596,
-          "premio": 2
+          "tipo": "6 (2 + 0)",
+          "ganadores": 360486,
+          "premio": 2.5
         }
       ],
       "sueno": 1
     },
     {
-      "id_sorteo": "1331914101",
+      "id_sorteo": "cg-EDMS-2026-12-17",
       "fecha_sorteo": "2026-12-17 21:30:00",
       "dia_semana": "Jueves",
       "numeros": [
@@ -3801,45 +3755,45 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª 6 + 1",
+          "tipo": "1 (6 + 1)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª 6 + 0",
+          "tipo": "2 (6 + 0)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 3,
-          "tipo": "3ª 5 + 0/1",
-          "ganadores": 28,
-          "premio": 488
+          "tipo": "3 (5 + 0)",
+          "ganadores": 120,
+          "premio": 488.61
         },
         {
           "categoria": 4,
-          "tipo": "4ª 4 + 0/1",
-          "ganadores": 1340,
-          "premio": 33
+          "tipo": "4 (4 + 0)",
+          "ganadores": 4972,
+          "premio": 33.06
         },
         {
           "categoria": 5,
-          "tipo": "5ª 3 + 0/1",
-          "ganadores": 18328,
-          "premio": 4
+          "tipo": "5 (3 + 0)",
+          "ganadores": 70040,
+          "premio": 4.93
         },
         {
           "categoria": 6,
-          "tipo": "6ª 2 + 0/1",
-          "ganadores": 105789,
-          "premio": 2
+          "tipo": "6 (2 + 0)",
+          "ganadores": 409644,
+          "premio": 2.5
         }
       ],
       "sueno": 5
     },
     {
-      "id_sorteo": "1331614100",
+      "id_sorteo": "cg-EDMS-2026-12-14",
       "fecha_sorteo": "2026-12-14 21:30:00",
       "dia_semana": "Lunes",
       "numeros": [
@@ -3853,45 +3807,45 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª 6 + 1",
-          "ganadores": 0,
+          "tipo": "1 (6 + 1)",
+          "ganadores": 1,
           "premio": 7200000
         },
         {
           "categoria": 2,
-          "tipo": "2ª 6 + 0",
-          "ganadores": 0,
+          "tipo": "2 (6 + 0)",
+          "ganadores": 1,
           "premio": 120000
         },
         {
           "categoria": 3,
-          "tipo": "3ª 5 + 0/1",
-          "ganadores": 17,
-          "premio": 658
+          "tipo": "3 (5 + 0)",
+          "ganadores": 89,
+          "premio": 658.77
         },
         {
           "categoria": 4,
-          "tipo": "4ª 4 + 0/1",
-          "ganadores": 1040,
-          "premio": 36
+          "tipo": "4 (4 + 0)",
+          "ganadores": 4498,
+          "premio": 36.54
         },
         {
           "categoria": 5,
-          "tipo": "5ª 3 + 0/1",
-          "ganadores": 14999,
-          "premio": 5
+          "tipo": "5 (3 + 0)",
+          "ganadores": 64497,
+          "premio": 5.35
         },
         {
           "categoria": 6,
-          "tipo": "6ª 2 + 0/1",
-          "ganadores": 90900,
-          "premio": 2
+          "tipo": "6 (2 + 0)",
+          "ganadores": 377029,
+          "premio": 2.5
         }
       ],
       "sueno": 1
     },
     {
-      "id_sorteo": "1331214099",
+      "id_sorteo": "cg-EDMS-2026-12-10",
       "fecha_sorteo": "2026-12-10 21:30:00",
       "dia_semana": "Jueves",
       "numeros": [
@@ -3905,45 +3859,45 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª 6 + 1",
+          "tipo": "1 (6 + 1)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª 6 + 0",
+          "tipo": "2 (6 + 0)",
           "ganadores": 1,
           "premio": 120000
         },
         {
           "categoria": 3,
-          "tipo": "3ª 5 + 0/1",
-          "ganadores": 29,
-          "premio": 611
+          "tipo": "3 (5 + 0)",
+          "ganadores": 105,
+          "premio": 611.25
         },
         {
           "categoria": 4,
-          "tipo": "4ª 4 + 0/1",
-          "ganadores": 1073,
-          "premio": 41
+          "tipo": "4 (4 + 0)",
+          "ganadores": 4343,
+          "premio": 41.43
         },
         {
           "categoria": 5,
-          "tipo": "5ª 3 + 0/1",
-          "ganadores": 16272,
-          "premio": 5
+          "tipo": "5 (3 + 0)",
+          "ganadores": 66353,
+          "premio": 5.69
         },
         {
           "categoria": 6,
-          "tipo": "6ª 2 + 0/1",
-          "ganadores": 100723,
-          "premio": 2
+          "tipo": "6 (2 + 0)",
+          "ganadores": 408046,
+          "premio": 2.5
         }
       ],
       "sueno": 4
     },
     {
-      "id_sorteo": "1330914098",
+      "id_sorteo": "cg-EDMS-2026-12-07",
       "fecha_sorteo": "2026-12-07 21:30:00",
       "dia_semana": "Lunes",
       "numeros": [
@@ -3957,47 +3911,48 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª 6 + 1",
+          "tipo": "1 (6 + 1)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª 6 + 0",
+          "tipo": "2 (6 + 0)",
           "ganadores": 1,
           "premio": 120000
         },
         {
           "categoria": 3,
-          "tipo": "3ª 5 + 0/1",
-          "ganadores": 24,
-          "premio": 727
+          "tipo": "3 (5 + 0)",
+          "ganadores": 100,
+          "premio": 727.02
         },
         {
           "categoria": 4,
-          "tipo": "4ª 4 + 0/1",
-          "ganadores": 852,
-          "premio": 55
+          "tipo": "4 (4 + 0)",
+          "ganadores": 3646,
+          "premio": 55.9
         },
         {
           "categoria": 5,
-          "tipo": "5ª 3 + 0/1",
-          "ganadores": 12367,
-          "premio": 7
+          "tipo": "5 (3 + 0)",
+          "ganadores": 53724,
+          "premio": 7.97
         },
         {
           "categoria": 6,
-          "tipo": "6ª 2 + 0/1",
-          "ganadores": 77554,
-          "premio": 2
+          "tipo": "6 (2 + 0)",
+          "ganadores": 341257,
+          "premio": 2.5
         }
       ],
       "sueno": 1
     },
     {
-      "id_sorteo": "1330514097",
+      "id_sorteo": "cg-EDMS-2026-12-03",
       "fecha_sorteo": "2026-12-03 21:30:00",
       "dia_semana": "Jueves",
+      "bote": 50000,
       "numeros": [
         13,
         21,
@@ -4009,47 +3964,48 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª 6 + 1",
-          "ganadores": 0,
+          "tipo": "1 (6 + 1)",
+          "ganadores": 1,
           "premio": 18000000
         },
         {
           "categoria": 2,
-          "tipo": "2ª 6 + 0",
+          "tipo": "2 (6 + 0)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 3,
-          "tipo": "3ª 5 + 0/1",
-          "ganadores": 33,
-          "premio": 717
+          "tipo": "3 (5 + 0)",
+          "ganadores": 108,
+          "premio": 717.91
         },
         {
           "categoria": 4,
-          "tipo": "4ª 4 + 0/1",
-          "ganadores": 1341,
-          "premio": 39
+          "tipo": "4 (4 + 0)",
+          "ganadores": 5495,
+          "premio": 39.55
         },
         {
           "categoria": 5,
-          "tipo": "5ª 3 + 0/1",
-          "ganadores": 19008,
-          "premio": 5
+          "tipo": "5 (3 + 0)",
+          "ganadores": 78464,
+          "premio": 5.82
         },
         {
           "categoria": 6,
-          "tipo": "6ª 2 + 0/1",
-          "ganadores": 113887,
-          "premio": 2
+          "tipo": "6 (2 + 0)",
+          "ganadores": 466578,
+          "premio": 2.5
         }
       ],
       "sueno": 3
     },
     {
-      "id_sorteo": "1330214096",
+      "id_sorteo": "cg-EDMS-2026-11-30",
       "fecha_sorteo": "2026-11-30 21:30:00",
       "dia_semana": "Lunes",
+      "bote": 50000,
       "numeros": [
         2,
         23,
@@ -4061,47 +4017,48 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª 6 + 1",
+          "tipo": "1 (6 + 1)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª 6 + 0",
+          "tipo": "2 (6 + 0)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 3,
-          "tipo": "3ª 5 + 0/1",
-          "ganadores": 21,
-          "premio": 811
+          "tipo": "3 (5 + 0)",
+          "ganadores": 0,
+          "premio": 0
         },
         {
           "categoria": 4,
-          "tipo": "4ª 4 + 0/1",
-          "ganadores": 1016,
-          "premio": 44
+          "tipo": "4 (4 + 0)",
+          "ganadores": 0,
+          "premio": 0
         },
         {
           "categoria": 5,
-          "tipo": "5ª 3 + 0/1",
-          "ganadores": 16388,
-          "premio": 6
+          "tipo": "5 (3 + 0)",
+          "ganadores": 0,
+          "premio": 0
         },
         {
           "categoria": 6,
-          "tipo": "6ª 2 + 0/1",
-          "ganadores": 100596,
-          "premio": 2
+          "tipo": "6 (2 + 0)",
+          "ganadores": 0,
+          "premio": 0
         }
       ],
       "sueno": 5
     },
     {
-      "id_sorteo": "1329814095",
+      "id_sorteo": "cg-EDMS-2026-11-26",
       "fecha_sorteo": "2026-11-26 21:30:00",
       "dia_semana": "Jueves",
+      "bote": 50000,
       "numeros": [
         1,
         11,
@@ -4113,39 +4070,39 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª 6 + 1",
+          "tipo": "1 (6 + 1)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª 6 + 0",
+          "tipo": "2 (6 + 0)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 3,
-          "tipo": "3ª 5 + 0/1",
-          "ganadores": 24,
-          "premio": 685
+          "tipo": "3 (5 + 0)",
+          "ganadores": 130,
+          "premio": 685.28
         },
         {
           "categoria": 4,
-          "tipo": "4ª 4 + 0/1",
-          "ganadores": 1237,
+          "tipo": "4 (4 + 0)",
+          "ganadores": 5946,
           "premio": 42
         },
         {
           "categoria": 5,
-          "tipo": "5ª 3 + 0/1",
-          "ganadores": 18938,
-          "premio": 5
+          "tipo": "5 (3 + 0)",
+          "ganadores": 89446,
+          "premio": 5.86
         },
         {
           "categoria": 6,
-          "tipo": "6ª 2 + 0/1",
-          "ganadores": 114104,
-          "premio": 2
+          "tipo": "6 (2 + 0)",
+          "ganadores": 543374,
+          "premio": 2.5
         }
       ],
       "sueno": 4
