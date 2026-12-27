@@ -38,6 +38,9 @@ import {
 } from './savedTickets.ts';
 import {toggleTheme} from './theme.ts';
 
+const FOCUS_RING =
+  'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)]';
+
 export class AppController {
   private root: HTMLElement;
   private dataset: ResultadosDataset | null = null;
@@ -98,125 +101,241 @@ export class AppController {
 
   private renderShell(): void {
     const isDark = document.documentElement.classList.contains('dark');
+    const themeLabel = isDark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro';
 
     this.root.innerHTML = `
-      <div class="min-h-screen flex flex-col bg-neutral-50 dark:bg-[#0f0f0f] text-neutral-950 dark:text-neutral-100">
-        <header class="sticky top-0 z-30 border-b border-neutral-200 dark:border-neutral-800 bg-neutral-50/90 dark:bg-[#0f0f0f]/90 backdrop-blur-md pt-safe">
-          <div class="mx-auto max-w-6xl px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-            <div class="flex items-center gap-3 min-w-0">
-              <img
-                src="./assets/aistudio/Gemini_Generated_Image_hwgudohwgudohwgu_b0b93ed6.jpeg"
-                alt="Logo Lotería by XivIoT"
-                width="36"
-                height="36"
-                referrerpolicy="no-referrer"
-                class="h-9 w-9 rounded-lg object-cover border border-neutral-200 dark:border-neutral-700 shrink-0 bg-black"
-              />
-              <a href="./" class="text-base sm:text-lg font-bold tracking-tight text-neutral-950 dark:text-neutral-100 whitespace-nowrap truncate">
-                Lotería by XivIoT
-              </a>
+      <div class="min-h-dvh flex flex-col lg:flex-row bg-[var(--md-background)] text-[var(--md-on-background)]">
+        <!-- Desktop Navigation Rail (>= 1024px) -->
+        <aside
+          aria-label="Navegación principal"
+          class="hidden lg:flex flex-col items-center justify-between w-[88px] shrink-0 sticky top-0 h-dvh bg-[var(--md-surface-container-low)] border-r border-[var(--md-outline-variant)]/40 py-5 px-2 z-30"
+        >
+          <a
+            href="./"
+            title="Lotería by XivIoT"
+            class="flex items-center justify-center rounded-2xl ${FOCUS_RING} md-transition hover:opacity-90"
+          >
+            <img
+              src="./assets/aistudio/Gemini_Generated_Image_hwgudohwgudohwgu_b0b93ed6.jpeg"
+              alt="Logo Lotería by XivIoT"
+              width="44"
+              height="44"
+              referrerpolicy="no-referrer"
+              class="h-11 w-11 rounded-2xl object-cover bg-[var(--md-surface-container-highest)] md-card-border"
+            />
+          </a>
+
+          <nav aria-label="Secciones" class="flex flex-col items-center gap-3 w-full">
+            <button
+              type="button"
+              data-nav-dest="checker"
+              class="group w-full flex flex-col items-center gap-1 py-1 rounded-2xl ${FOCUS_RING} md-transition"
+            >
+              <span
+                data-nav-pill="checker"
+                class="flex h-8 w-14 items-center justify-center rounded-full md-transition"
+              >
+                ${ICONS.navChecker}
+              </span>
+              <span class="text-[11px] font-semibold tracking-tight whitespace-nowrap">Comprobar</span>
+            </button>
+
+            <button
+              type="button"
+              data-nav-dest="tickets"
+              class="group w-full flex flex-col items-center gap-1 py-1 rounded-2xl ${FOCUS_RING} md-transition"
+            >
+              <span
+                data-nav-pill="tickets"
+                class="relative flex h-8 w-14 items-center justify-center rounded-full md-transition"
+              >
+                ${ICONS.navTickets}
+              </span>
+              <span class="text-[11px] font-semibold tracking-tight whitespace-nowrap">
+                Boletos (<span data-tickets-count>${this.tickets.length}</span>)
+              </span>
+            </button>
+          </nav>
+
+          <div class="flex flex-col items-center gap-2">
+            <div id="pwa-install-rail-slot" class="flex items-center justify-center"></div>
+
+            <button
+              type="button"
+              data-theme-toggle
+              aria-label="${themeLabel}"
+              title="${themeLabel}"
+              class="h-11 w-11 flex items-center justify-center rounded-full bg-[var(--md-surface-container)] text-[var(--md-on-surface)] hover:bg-[var(--md-surface-container-high)] ${FOCUS_RING} md-transition"
+            >
+              ${isDark ? ICONS.sun : ICONS.moon}
+            </button>
+
+            <a
+              href="https://xiviot.com/"
+              aria-label="Volver a la Suite XivIoT"
+              title="Volver a la Suite XivIoT"
+              class="h-11 w-11 flex items-center justify-center rounded-full text-[var(--md-on-surface-variant)] hover:bg-[var(--md-surface-container-high)] hover:text-[var(--md-on-surface)] ${FOCUS_RING} md-transition"
+            >
+              ${ICONS.suiteHome}
+            </a>
+          </div>
+        </aside>
+
+        <!-- Main Workspace Column -->
+        <div class="flex-1 min-w-0 flex flex-col">
+          <!-- Mobile / Tablet Sticky Top App Bar (< 1024px) -->
+          <header class="lg:hidden sticky top-0 z-30 border-b border-[var(--md-outline-variant)]/40 bg-[var(--md-bar-glass)] backdrop-blur-md pt-safe">
+            <div class="mx-auto max-w-6xl px-4 sm:px-6 h-14 flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <img
+                  src="./assets/aistudio/Gemini_Generated_Image_hwgudohwgudohwgu_b0b93ed6.jpeg"
+                  alt="Logo Lotería by XivIoT"
+                  width="32"
+                  height="32"
+                  referrerpolicy="no-referrer"
+                  class="h-8 w-8 rounded-xl object-cover bg-[var(--md-surface-container-highest)] shrink-0"
+                />
+                <a
+                  href="./"
+                  class="text-base font-bold tracking-tight text-[var(--md-on-surface)] whitespace-nowrap truncate rounded-lg ${FOCUS_RING}"
+                >
+                  Lotería by XivIoT
+                </a>
+              </div>
+
+              <div class="flex items-center gap-1.5 shrink-0">
+                <a
+                  href="https://xiviot.com/"
+                  aria-label="Volver a la Suite XivIoT"
+                  title="Volver a la Suite XivIoT"
+                  class="min-h-[44px] inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 rounded-full text-xs font-semibold text-[var(--md-secondary)] hover:bg-[var(--md-secondary-container)] hover:text-[var(--md-on-secondary-container)] ${FOCUS_RING} md-transition whitespace-nowrap shrink-0"
+                >
+                  ${ICONS.arrowLeft}
+                  <span class="hidden sm:inline">Suite</span>
+                </a>
+
+                <div id="pwa-install-slot" class="flex items-center"></div>
+
+                <button
+                  type="button"
+                  id="theme-toggle-btn"
+                  data-theme-toggle
+                  aria-label="${themeLabel}"
+                  title="${themeLabel}"
+                  class="h-11 w-11 flex items-center justify-center rounded-full bg-[var(--md-surface-container)] text-[var(--md-on-surface)] hover:bg-[var(--md-surface-container-high)] ${FOCUS_RING} md-transition shrink-0"
+                >
+                  ${isDark ? ICONS.sun : ICONS.moon}
+                </button>
+              </div>
+            </div>
+          </header>
+
+          <main class="flex-1 mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8 pt-5 sm:pt-7 pb-24 lg:pb-8">
+            <div id="offline-indicator" class="hidden mb-4"></div>
+
+            <div class="mb-5 flex flex-wrap items-end justify-between gap-3">
+              <div class="min-w-0">
+                <p class="hidden lg:block text-xs font-semibold tracking-wide text-[var(--md-secondary)] mb-1">
+                  Lotería by XivIoT
+                </p>
+                <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--md-on-surface)]" style="text-wrap: balance;">
+                  Comprobar resultados y premios SELAE
+                </h1>
+                <p id="dataset-meta" class="mt-1 text-xs text-[var(--md-on-surface-variant)] tabular-nums">
+                  Cargando últimos sorteos oficiales…
+                </p>
+              </div>
             </div>
 
-            <div class="flex items-center gap-2 shrink-0">
+            <div id="app-content" class="grid grid-cols-1 lg:grid-cols-[minmax(0,1.45fr)_minmax(340px,1fr)] gap-5 sm:gap-6 items-start">
+              <div id="checker-column" class="space-y-5 min-w-0 scroll-mt-6">
+                <div class="rounded-[24px] md-card-border bg-[var(--md-surface-container-low)] p-6 text-sm text-[var(--md-on-surface-variant)]">
+                  Cargando sorteos…
+                </div>
+              </div>
+              <aside id="tickets-column" class="hidden lg:block min-w-0 scroll-mt-6"></aside>
+            </div>
+          </main>
+
+          <footer class="border-t border-[var(--md-outline-variant)]/40 bg-[var(--md-surface-container-low)]/70 pb-24 lg:pb-0">
+            <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <div class="space-y-1 max-w-2xl">
+                <p class="text-xs leading-relaxed text-[var(--md-on-surface-variant)]">
+                  Aviso legal: Los resultados mostrados tienen carácter meramente informativo. El único documento válido para el cobro de premios es la lista oficial publicada por Loterías y Apuestas del Estado (SELAE).
+                </p>
+                <p class="text-xs text-[var(--md-on-surface-variant)]">
+                  Lotería by XivIoT · Herramienta gratuita y offline · <a href="https://xiviot.com/" class="underline font-medium text-[var(--md-primary)] hover:opacity-80 ${FOCUS_RING}">xiviot.com</a>
+                </p>
+              </div>
               <a
-                href="https://xiviot.com/"
-                class="min-h-[44px] inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs sm:text-sm font-medium text-neutral-700 dark:text-neutral-300 hover:text-neutral-950 dark:hover:text-neutral-100 hover:bg-neutral-200/60 dark:hover:bg-neutral-800 transition-colors whitespace-nowrap shrink-0"
+                href="${KOFI_URL}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="min-h-[44px] inline-flex items-center gap-2 px-5 py-2 rounded-full md-card-border bg-[var(--md-secondary-container)] text-[var(--md-on-secondary-container)] text-xs font-semibold hover:opacity-90 ${FOCUS_RING} md-transition whitespace-nowrap shrink-0"
               >
-                ${ICONS.arrowLeft}
-                <span class="hidden sm:inline">Volver a la Suite</span>
-                <span class="sm:hidden">Suite</span>
+                ${ICONS.kofiCup}
+                <span>Donación</span>
               </a>
-
-              <div id="pwa-install-slot" class="flex items-center"></div>
-
-              <button
-                type="button"
-                id="theme-toggle-btn"
-                aria-label="${isDark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}"
-                title="${isDark ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro'}"
-                class="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 text-neutral-800 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors shrink-0"
-              >
-                ${isDark ? ICONS.sun : ICONS.moon}
-              </button>
             </div>
-          </div>
-        </header>
+          </footer>
+        </div>
 
-        <main class="flex-1 mx-auto w-full max-w-6xl px-4 sm:px-6 py-6 sm:py-8">
-          <div id="offline-indicator" class="hidden mb-4"></div>
-
-          <div class="mb-5 flex flex-wrap items-baseline justify-between gap-2">
-            <div>
-              <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-950 dark:text-neutral-100" style="text-wrap: balance;">
-                Comprobar resultados y premios SELAE
-              </h1>
-              <p id="dataset-meta" class="mt-1 text-xs text-neutral-600 dark:text-neutral-400">
-                Cargando últimos sorteos oficiales…
-              </p>
-            </div>
-          </div>
-
-          <div id="mobile-view-tabs" class="lg:hidden mb-5 grid grid-cols-2 gap-1 p-1 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-100 dark:bg-neutral-900">
+        <!-- Mobile / Tablet Fixed Bottom Navigation Bar (< 1024px) -->
+        <nav
+          aria-label="Navegación inferior"
+          class="lg:hidden fixed bottom-0 inset-x-0 z-30 border-t border-[var(--md-outline-variant)]/40 bg-[var(--md-surface-container-low)]/95 backdrop-blur-md pb-[env(safe-area-inset-bottom)]"
+        >
+          <div class="grid grid-cols-2 h-16 max-w-md mx-auto">
             <button
               type="button"
               data-mobile-tab="checker"
-              class="min-h-[44px] rounded-lg text-xs font-semibold transition-colors"
+              class="flex flex-col items-center justify-center gap-1 ${FOCUS_RING} md-transition"
             >
-              Comprobador
+              <span
+                data-mobile-pill="checker"
+                class="flex h-8 w-16 items-center justify-center rounded-full md-transition"
+              >
+                ${ICONS.navChecker}
+              </span>
+              <span class="text-[11px] font-semibold leading-none whitespace-nowrap">Comprobador</span>
             </button>
+
             <button
               type="button"
               data-mobile-tab="tickets"
-              class="min-h-[44px] rounded-lg text-xs font-semibold transition-colors"
+              class="flex flex-col items-center justify-center gap-1 ${FOCUS_RING} md-transition"
             >
-              Mis Boletos (<span id="mobile-tickets-count">${this.tickets.length}</span>)
+              <span
+                data-mobile-pill="tickets"
+                class="flex h-8 w-16 items-center justify-center rounded-full md-transition"
+              >
+                ${ICONS.navTickets}
+              </span>
+              <span class="text-[11px] font-semibold leading-none whitespace-nowrap">
+                Mis Boletos (<span data-tickets-count>${this.tickets.length}</span>)
+              </span>
             </button>
           </div>
-
-          <div id="app-content" class="grid grid-cols-1 lg:grid-cols-[minmax(0,1.45fr)_minmax(340px,1fr)] gap-6 items-start">
-            <div id="checker-column" class="space-y-5">
-              <div class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-6 text-sm text-neutral-600 dark:text-neutral-400">
-                Cargando sorteos…
-              </div>
-            </div>
-            <aside id="tickets-column" class="hidden lg:block"></aside>
-          </div>
-        </main>
-
-        <footer class="border-t border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900/60 pb-safe">
-          <div class="mx-auto max-w-6xl px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <div class="space-y-1 max-w-2xl">
-              <p class="text-xs leading-relaxed text-neutral-600 dark:text-neutral-400">
-                Aviso legal: Los resultados mostrados tienen carácter meramente informativo. El único documento válido para el cobro de premios es la lista oficial publicada por Loterías y Apuestas del Estado (SELAE).
-              </p>
-              <p class="text-xs text-neutral-500 dark:text-neutral-500">
-                Lotería by XivIoT · Herramienta gratuita y offline · <a href="https://xiviot.com/" class="underline hover:text-neutral-900 dark:hover:text-neutral-200">xiviot.com</a>
-              </p>
-            </div>
-            <a
-              href="${KOFI_URL}"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-800 text-xs font-semibold text-neutral-950 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-700 transition-colors whitespace-nowrap shrink-0"
-            >
-              ${ICONS.kofiCup}
-              <span>Donación</span>
-            </a>
-          </div>
-        </footer>
+        </nav>
       </div>
     `;
 
-    initPWAInstall(this.root.querySelector('#pwa-install-slot'));
+    initPWAInstall(
+      this.root.querySelector('#pwa-install-slot'),
+      this.root.querySelector('#pwa-install-rail-slot'),
+    );
     initOfflineIndicator(this.root.querySelector('#offline-indicator'));
 
-    const themeBtn = this.root.querySelector('#theme-toggle-btn');
-    themeBtn?.addEventListener('click', () => {
-      const next = toggleTheme();
-      themeBtn.innerHTML = next === 'dark' ? ICONS.sun : ICONS.moon;
-      const label = next === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro';
-      themeBtn.setAttribute('aria-label', label);
-      themeBtn.setAttribute('title', label);
+    this.root.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const next = toggleTheme();
+        const label = next === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro';
+        this.root.querySelectorAll('[data-theme-toggle]').forEach((el) => {
+          el.innerHTML = next === 'dark' ? ICONS.sun : ICONS.moon;
+          el.setAttribute('aria-label', label);
+          el.setAttribute('title', label);
+        });
+      });
     });
 
     this.root.querySelectorAll('[data-mobile-tab]').forEach((btn) => {
@@ -224,6 +343,19 @@ export class AppController {
         const view = btn.getAttribute('data-mobile-tab') as 'checker' | 'tickets';
         this.mobileView = view;
         this.syncMobileTabs();
+        window.scrollTo({top: 0, behavior: 'smooth'});
+      });
+    });
+
+    this.root.querySelectorAll('[data-nav-dest]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const dest = btn.getAttribute('data-nav-dest') as 'checker' | 'tickets';
+        this.mobileView = dest;
+        this.syncMobileTabs();
+        const target = this.root.querySelector(
+          dest === 'checker' ? '#checker-column' : '#tickets-column',
+        );
+        target?.scrollIntoView({behavior: 'smooth', block: 'start'});
       });
     });
 
@@ -233,17 +365,45 @@ export class AppController {
   private syncMobileTabs(): void {
     const checkerCol = this.root.querySelector('#checker-column');
     const ticketsCol = this.root.querySelector('#tickets-column');
-    const countEl = this.root.querySelector('#mobile-tickets-count');
-    if (countEl) countEl.textContent = String(this.tickets.length);
+
+    this.root.querySelectorAll('[data-tickets-count]').forEach((el) => {
+      el.textContent = String(this.tickets.length);
+    });
 
     this.root.querySelectorAll('[data-mobile-tab]').forEach((btn) => {
-      const tab = btn.getAttribute('data-mobile-tab');
+      const tab = btn.getAttribute('data-mobile-tab') as 'checker' | 'tickets';
       const active = tab === this.mobileView;
-      btn.className = `min-h-[44px] rounded-lg text-xs font-semibold transition-colors ${
-        active
-          ? 'bg-white dark:bg-neutral-800 text-neutral-950 dark:text-neutral-100 shadow-sm'
-          : 'text-neutral-600 dark:text-neutral-400 hover:text-neutral-950 dark:hover:text-neutral-100'
+      btn.setAttribute('aria-current', active ? 'page' : 'false');
+      btn.className = `flex flex-col items-center justify-center gap-1 ${FOCUS_RING} md-transition ${
+        active ? 'text-[var(--md-on-surface)]' : 'text-[var(--md-on-surface-variant)]'
       }`;
+      const pill = btn.querySelector('[data-mobile-pill]');
+      if (pill) {
+        pill.className = `flex h-8 w-16 items-center justify-center rounded-full md-transition ${
+          active
+            ? 'bg-[var(--md-primary-container)] text-[var(--md-on-primary-container)]'
+            : 'bg-transparent text-[var(--md-on-surface-variant)]'
+        }`;
+      }
+    });
+
+    this.root.querySelectorAll('[data-nav-dest]').forEach((btn) => {
+      const dest = btn.getAttribute('data-nav-dest') as 'checker' | 'tickets';
+      const active = dest === this.mobileView;
+      btn.setAttribute('aria-current', active ? 'page' : 'false');
+      btn.className = `group w-full flex flex-col items-center gap-1 py-1 rounded-2xl ${FOCUS_RING} md-transition ${
+        active
+          ? 'text-[var(--md-on-surface)]'
+          : 'text-[var(--md-on-surface-variant)] hover:text-[var(--md-on-surface)]'
+      }`;
+      const pill = btn.querySelector('[data-nav-pill]');
+      if (pill) {
+        pill.className = `flex h-8 w-14 items-center justify-center rounded-full md-transition ${
+          active
+            ? 'bg-[var(--md-primary-container)] text-[var(--md-on-primary-container)]'
+            : 'group-hover:bg-[var(--md-surface-container-high)] text-[var(--md-on-surface-variant)]'
+        }`;
+      }
     });
 
     if (checkerCol && ticketsCol) {
@@ -261,9 +421,12 @@ export class AppController {
     const checkerCol = this.root.querySelector('#checker-column');
     if (checkerCol) {
       checkerCol.innerHTML = `
-        <div class="rounded-xl border border-red-300 dark:border-red-900 bg-red-50 dark:bg-red-950/30 p-6 text-sm text-red-900 dark:text-red-200">
-          <p class="font-semibold">Error al cargar los resultados</p>
-          <p class="mt-1 text-xs">${escapeHtml(message)}</p>
+        <div role="alert" class="rounded-[24px] bg-[var(--md-error-container)] text-[var(--md-on-error-container)] md-card-border p-6 flex items-start gap-3">
+          ${ICONS.alertTriangle}
+          <div>
+            <p class="text-sm font-bold">Error al cargar los resultados</p>
+            <p class="mt-1 text-xs leading-relaxed">${escapeHtml(message)}</p>
+          </div>
         </div>
       `;
     }
@@ -298,10 +461,11 @@ export class AppController {
         <button
           type="button"
           data-select-game="${game.id}"
-          class="min-h-[44px] px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap shrink-0 ${
+          aria-pressed="${isActive ? 'true' : 'false'}"
+          class="min-h-[44px] px-4 py-2 rounded-full text-xs font-semibold ${FOCUS_RING} md-transition whitespace-nowrap shrink-0 ${
             isActive
-              ? 'bg-neutral-950 text-white dark:bg-neutral-100 dark:text-neutral-950'
-              : 'border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800'
+              ? 'bg-[var(--md-secondary-container)] text-[var(--md-on-secondary-container)]'
+              : 'md-card-border bg-[var(--md-surface-container-low)] text-[var(--md-on-surface-variant)] hover:bg-[var(--md-surface-container-high)] hover:text-[var(--md-on-surface)]'
           }"
         >
           ${escapeHtml(game.shortName)}
@@ -321,17 +485,17 @@ export class AppController {
       .join('');
 
     checkerCol.innerHTML = `
-      <nav aria-label="Seleccionar sorteo" class="flex flex-wrap gap-2">
+      <nav aria-label="Seleccionar sorteo" class="flex overflow-x-auto native-scroll sm:flex-wrap gap-2 pb-0.5">
         ${gameTabsHtml}
       </nav>
 
-      <section class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-5 sm:p-6 space-y-5">
+      <section class="rounded-[24px] md-card-border bg-[var(--md-surface-container-low)] p-5 sm:p-6 space-y-5">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div>
-            <h2 class="text-base font-semibold text-neutral-950 dark:text-neutral-100">
+          <div class="min-w-0">
+            <h2 class="text-base font-bold text-[var(--md-on-surface)]">
               Comprobar ${escapeHtml(config.name)}
             </h2>
-            <p class="text-xs text-neutral-600 dark:text-neutral-400">
+            <p class="text-xs text-[var(--md-on-surface-variant)] mt-0.5">
               ${escapeHtml(config.schedule)} · ${escapeHtml(config.description)}
             </p>
           </div>
@@ -340,7 +504,7 @@ export class AppController {
             <select
               id="draw-date-select"
               data-select-draw
-              class="w-full min-h-[44px] rounded-lg border border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-800 px-3 text-xs font-medium text-neutral-950 dark:text-neutral-100 focus:outline-none focus:ring-2 focus:ring-neutral-950 dark:focus:ring-neutral-200"
+              class="w-full min-h-[44px] rounded-2xl md-card-border bg-[var(--md-surface-container-lowest)] px-3.5 text-xs font-semibold text-[var(--md-on-surface)] ${FOCUS_RING} md-transition"
             >
               ${drawOptionsHtml || '<option value="">Sin sorteos</option>'}
             </select>
@@ -353,14 +517,14 @@ export class AppController {
           <div class="flex flex-wrap items-center gap-2.5 pt-1">
             <button
               type="submit"
-              class="min-h-[48px] px-6 py-2.5 rounded-lg text-sm font-semibold bg-neutral-950 text-white hover:bg-neutral-800 dark:bg-neutral-100 dark:text-neutral-950 dark:hover:bg-neutral-200 transition-colors whitespace-nowrap"
+              class="min-h-[48px] px-6 py-2.5 rounded-full text-sm font-semibold bg-[var(--md-primary)] text-[var(--md-on-primary)] hover:opacity-90 ${FOCUS_RING} focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--md-surface-container-low)] md-transition whitespace-nowrap"
             >
               Comprobar premio
             </button>
             <button
               type="button"
               data-btn-toggle-save
-              class="min-h-[48px] inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-neutral-300 dark:border-neutral-700 text-xs font-semibold text-neutral-800 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors whitespace-nowrap"
+              class="min-h-[48px] inline-flex items-center gap-2 px-5 py-2.5 rounded-full md-card-border bg-[var(--md-surface-container)] text-xs font-semibold text-[var(--md-on-surface)] hover:bg-[var(--md-surface-container-high)] ${FOCUS_RING} md-transition whitespace-nowrap"
             >
               ${ICONS.bookmark}
               <span>Guardar boleto</span>
@@ -370,7 +534,7 @@ export class AppController {
 
         ${
           this.showSaveAliasForm
-            ? `<form data-save-alias-form class="pt-3 border-t border-neutral-200 dark:border-neutral-800 flex flex-wrap items-center gap-2">
+            ? `<form data-save-alias-form class="rounded-2xl bg-[var(--md-surface-container)] p-3.5 flex flex-wrap items-center gap-2">
                 <label for="ticket-alias-input" class="sr-only">Alias del boleto</label>
                 <input
                   id="ticket-alias-input"
@@ -378,18 +542,18 @@ export class AppController {
                   name="alias"
                   maxlength="40"
                   placeholder="Nombre del boleto (ej. Décimo oficina)"
-                  class="min-h-[44px] flex-1 min-w-[200px] rounded-lg border border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-800 px-3 text-xs font-medium text-neutral-950 dark:text-neutral-100 focus:outline-none focus:ring-2 focus:ring-neutral-950 dark:focus:ring-neutral-200"
+                  class="min-h-[44px] flex-1 min-w-[180px] rounded-xl md-card-border bg-[var(--md-surface-container-lowest)] px-3.5 text-xs font-medium text-[var(--md-on-surface)] placeholder:text-[var(--md-on-surface-variant)]/60 ${FOCUS_RING}"
                 />
                 <button
                   type="submit"
-                  class="min-h-[44px] px-4 py-2 rounded-lg text-xs font-semibold bg-neutral-950 text-white dark:bg-neutral-100 dark:text-neutral-950 whitespace-nowrap"
+                  class="min-h-[44px] px-4 py-2 rounded-full text-xs font-semibold bg-[var(--md-secondary)] text-[var(--md-on-secondary)] hover:opacity-90 ${FOCUS_RING} whitespace-nowrap"
                 >
                   Confirmar guardado
                 </button>
                 <button
                   type="button"
                   data-cancel-save-alias
-                  class="min-h-[44px] px-3 py-2 rounded-lg text-xs font-medium text-neutral-600 dark:text-neutral-400 hover:bg-neutral-100 dark:hover:bg-neutral-800"
+                  class="min-h-[44px] px-3.5 py-2 rounded-full text-xs font-semibold text-[var(--md-on-surface-variant)] hover:bg-[var(--md-surface-container-highest)] ${FOCUS_RING}"
                 >
                   Cancelar
                 </button>
@@ -584,6 +748,13 @@ export class AppController {
     checkerCol.querySelector('[data-cancel-save-alias]')?.addEventListener('click', () => {
       this.showSaveAliasForm = false;
       this.renderCheckerColumn();
+    });
+
+    checkerCol.querySelector('[data-save-alias-form]')?.addEventListener('keydown', (e) => {
+      if ((e as KeyboardEvent).key === 'Escape') {
+        this.showSaveAliasForm = false;
+        this.renderCheckerColumn();
+      }
     });
 
     checkerCol.querySelector('[data-save-alias-form]')?.addEventListener('submit', (e) => {
@@ -844,6 +1015,12 @@ export class AppController {
     });
 
     ticketsCol.querySelectorAll('[data-edit-alias-form]').forEach((form) => {
+      form.addEventListener('keydown', (e) => {
+        if ((e as KeyboardEvent).key === 'Escape') {
+          this.editingTicketId = null;
+          this.renderTicketsColumn();
+        }
+      });
       form.addEventListener('submit', (e) => {
         e.preventDefault();
         const id = form.getAttribute('data-edit-alias-form') ?? '';

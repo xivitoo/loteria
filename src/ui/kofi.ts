@@ -9,6 +9,12 @@ export function initKofiSystem(): void {
   let timerId: number | null = null;
   let toastEl: HTMLElement | null = null;
 
+  const onKeyDown = (e: KeyboardEvent) => {
+    if (e.key === 'Escape' && toastEl) {
+      hideAndReschedule();
+    }
+  };
+
   const scheduleCheck = () => {
     if (timerId !== null) {
       window.clearTimeout(timerId);
@@ -25,6 +31,7 @@ export function initKofiSystem(): void {
     if (toastEl) {
       toastEl.remove();
       toastEl = null;
+      document.removeEventListener('keydown', onKeyDown);
     }
     nextShowAt = Date.now() + SNOOZE_INTERVAL_MS;
     scheduleCheck();
@@ -36,19 +43,19 @@ export function initKofiSystem(): void {
     const wrapper = document.createElement('aside');
     wrapper.setAttribute('aria-label', 'Apoyar a XivIoT en Ko-fi');
     wrapper.className =
-      'fixed bottom-4 right-4 z-40 max-w-sm w-[calc(100%-2rem)] sm:w-96 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 text-neutral-950 dark:text-neutral-100 shadow-lg p-4 transition-opacity duration-200';
+      'fixed bottom-24 lg:bottom-5 left-4 right-4 sm:left-auto sm:right-5 sm:w-96 z-40 rounded-[24px] md-card-border bg-[var(--md-surface-container-high)] text-[var(--md-on-surface)] p-4 md-transition shadow-sm';
 
     wrapper.innerHTML = `
       <div class="flex items-start justify-between gap-3">
-        <div class="flex items-start gap-3">
-          <div class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-900 dark:text-neutral-100">
+        <div class="flex items-start gap-3 min-w-0">
+          <div class="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-[var(--md-secondary-container)] text-[var(--md-on-secondary-container)]">
             ${ICONS.kofiCup}
           </div>
-          <div class="space-y-1">
-            <p class="text-sm font-semibold leading-snug text-neutral-950 dark:text-neutral-100">
+          <div class="space-y-1 min-w-0">
+            <p class="text-sm font-semibold leading-snug text-[var(--md-on-surface)]">
               ¿Te resulta útil Lotería by XivIoT?
             </p>
-            <p class="text-xs leading-relaxed text-neutral-600 dark:text-neutral-400">
+            <p class="text-xs leading-relaxed text-[var(--md-on-surface-variant)]">
               Es gratuita, sin anuncios y 100 % offline. Puedes apoyar su mantenimiento con un café.
             </p>
           </div>
@@ -57,16 +64,16 @@ export function initKofiSystem(): void {
           type="button"
           data-kofi-close
           aria-label="Cerrar aviso de donación"
-          class="min-h-[44px] min-w-[44px] -mt-2 -mr-2 flex items-center justify-center rounded-lg text-neutral-500 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors"
+          class="min-h-[44px] min-w-[44px] -mt-2 -mr-2 flex items-center justify-center rounded-full text-[var(--md-on-surface-variant)] hover:bg-[var(--md-surface-container-highest)] hover:text-[var(--md-on-surface)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] md-transition shrink-0"
         >
           ${ICONS.close}
         </button>
       </div>
-      <div class="mt-3 flex items-center justify-end gap-2">
+      <div class="mt-3.5 flex items-center justify-end gap-2">
         <button
           type="button"
           data-kofi-later
-          class="min-h-[44px] px-4 py-2 rounded-lg text-xs font-medium text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors whitespace-nowrap shrink-0"
+          class="min-h-[44px] px-4 py-2 rounded-full text-xs font-semibold text-[var(--md-on-surface-variant)] hover:bg-[var(--md-surface-container-highest)] hover:text-[var(--md-on-surface)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] md-transition whitespace-nowrap shrink-0"
         >
           Ahora no
         </button>
@@ -75,7 +82,7 @@ export function initKofiSystem(): void {
           target="_blank"
           rel="noopener noreferrer"
           data-kofi-cta
-          class="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold bg-neutral-950 text-white hover:bg-neutral-800 dark:bg-neutral-100 dark:text-neutral-950 dark:hover:bg-neutral-200 transition-colors whitespace-nowrap shrink-0"
+          class="min-h-[44px] inline-flex items-center gap-2 px-5 py-2 rounded-full text-xs font-semibold bg-[var(--md-primary)] text-[var(--md-on-primary)] hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--md-surface-container-high)] md-transition whitespace-nowrap shrink-0"
         >
           ${ICONS.kofiCup}
           <span>Donación</span>
@@ -90,6 +97,7 @@ export function initKofiSystem(): void {
     });
 
     document.body.appendChild(wrapper);
+    document.addEventListener('keydown', onKeyDown);
     toastEl = wrapper;
   };
 

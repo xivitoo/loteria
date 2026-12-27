@@ -17,8 +17,8 @@ function createManifestPlugin(basePath: string): Plugin {
       scope: './',
       display: 'standalone',
       orientation: 'portrait-primary',
-      theme_color: '#0f0f0f',
-      background_color: '#0f0f0f',
+      theme_color: '#f4fbf9',
+      background_color: '#0e1514',
       categories: ['utilities', 'finance'],
       icons: [
         {
@@ -51,8 +51,8 @@ function createManifestPlugin(basePath: string): Plugin {
       server.middlewares.use((req, res, next) => {
         const cleanUrl = req.url?.split('?')[0] ?? '';
         if (
-          cleanUrl === '/manifest.webmanifest' ||
-          cleanUrl === `${normalizedBase}manifest.webmanifest`
+          cleanUrl === '/manifest.json' ||
+          cleanUrl === `${normalizedBase}manifest.json`
         ) {
           res.setHeader('Content-Type', 'application/manifest+json; charset=utf-8');
           res.end(manifestPayload);
@@ -64,7 +64,7 @@ function createManifestPlugin(basePath: string): Plugin {
     generateBundle() {
       this.emitFile({
         type: 'asset',
-        fileName: 'manifest.webmanifest',
+        fileName: 'manifest.json',
         source: manifestPayload,
       });
     },

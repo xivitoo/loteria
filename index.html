@@ -16,7 +16,7 @@
     />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="geo.region" content="ES" />
-    <meta name="theme-color" content="#fafafa" />
+    <meta name="theme-color" content="#f4fbf9" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -28,7 +28,7 @@
     <link rel="alternate" hreflang="x-default" href="https://xiviot.com/loteria/" />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="https://xiviot.com/loteria/sitemap.xml" />
 
-    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="manifest" href="./manifest.json" />
     <link rel="icon" href="./favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/png" href="./favicon.png" sizes="64x64" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180" />
@@ -67,12 +67,15 @@
     <script>
       (function () {
         try {
-          var saved = localStorage.getItem('xiviot_loteria_theme');
+          var saved = localStorage.getItem('xiviot-theme') || localStorage.getItem('xiviot_loteria_theme');
           var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var meta = document.querySelector('meta[name="theme-color"]');
           if (dark) {
             document.documentElement.classList.add('dark');
-            var meta = document.querySelector('meta[name="theme-color"]');
-            if (meta) meta.setAttribute('content', '#0f0f0f');
+            if (meta) meta.setAttribute('content', '#0e1514');
+          } else {
+            document.documentElement.classList.remove('dark');
+            if (meta) meta.setAttribute('content', '#f4fbf9');
           }
         } catch (e) {}
       })();
@@ -178,24 +181,24 @@
       }
     </script>
   </head>
-  <body class="bg-neutral-50 text-neutral-950 dark:bg-[#0f0f0f] dark:text-neutral-100 antialiased">
+  <body class="bg-[var(--md-background)] text-[var(--md-on-background)] antialiased">
     <div id="root">
-      <div class="min-h-screen flex flex-col">
-        <header class="border-b border-neutral-200 dark:border-neutral-800 px-4 py-4">
-          <div class="mx-auto max-w-6xl flex items-center justify-between gap-4">
-            <div class="flex items-center gap-3">
+      <div class="min-h-dvh flex flex-col">
+        <header class="h-14 border-b border-[var(--md-outline-variant)]/40 bg-[var(--md-bar-glass)] backdrop-blur-md px-4 flex items-center">
+          <div class="mx-auto w-full max-w-6xl flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3 min-w-0">
               <img
                 src="./assets/aistudio/Gemini_Generated_Image_hwgudohwgudohwgu_b0b93ed6.jpeg"
                 alt="Logo Lotería by XivIoT"
-                width="36"
-                height="36"
-                class="h-9 w-9 rounded-lg object-cover bg-black"
+                width="32"
+                height="32"
+                class="h-8 w-8 rounded-xl object-cover bg-[var(--md-surface-container-highest)] shrink-0"
               />
-              <span class="text-lg font-bold">Lotería by XivIoT</span>
+              <span class="text-base font-bold truncate text-[var(--md-on-surface)]">Lotería by XivIoT</span>
             </div>
             <a
               href="https://xiviot.com/"
-              class="min-h-[44px] inline-flex items-center px-3 py-2 text-sm font-medium underline"
+              class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full text-xs font-semibold text-[var(--md-secondary)] hover:bg-[var(--md-secondary-container)] hover:text-[var(--md-on-secondary-container)] md-transition whitespace-nowrap shrink-0"
             >
               ← Volver a la Suite
             </a>
@@ -203,39 +206,41 @@
         </header>
 
         <main class="flex-1 mx-auto max-w-4xl px-4 py-8 space-y-6">
-          <section class="space-y-2">
-            <h1 class="text-2xl font-bold">Comprobar Lotería Nacional, La Primitiva, Bonoloto, Euromillones, El Gordo y EuroDreams</h1>
-            <p class="text-sm text-neutral-600 dark:text-neutral-400">
+          <section class="rounded-[28px] bg-[var(--md-surface-container-low)] md-card-border p-6 space-y-2">
+            <h1 class="text-2xl font-bold tracking-tight text-[var(--md-on-surface)]">
+              Comprobar Lotería Nacional, La Primitiva, Bonoloto, Euromillones, El Gordo y EuroDreams
+            </h1>
+            <p class="text-sm text-[var(--md-on-surface-variant)]">
               Comprobador rápido, gratuito y 100 % offline para los 6 principales sorteos de Loterías y Apuestas del Estado (SELAE) en España.
             </p>
           </section>
 
-          <section class="space-y-2">
-            <h2 class="text-lg font-semibold">Sorteos compatibles</h2>
-            <ul class="list-disc list-inside text-sm space-y-1 text-neutral-700 dark:text-neutral-300">
-              <li><strong>Lotería Nacional:</strong> Premios mayores, extracciones, aproximaciones, centenas, pedrea y reintegros.</li>
-              <li><strong>La Primitiva + El Joker:</strong> Combinación de 6 números, complementario, reintegro y código Joker de 7 cifras.</li>
-              <li><strong>Bonoloto:</strong> Sorteos diarios con 6 números, complementario y reintegro.</li>
-              <li><strong>Euromillones + El Millón:</strong> 5 números, 2 estrellas y comprobación del código de El Millón.</li>
-              <li><strong>El Gordo de la Primitiva:</strong> 5 números y número clave de los domingos.</li>
-              <li><strong>EuroDreams:</strong> 6 números y número Sueño con cálculo de premios vitalicios y categorías menores.</li>
+          <section class="rounded-[24px] bg-[var(--md-surface-container-low)] md-card-border p-6 space-y-2">
+            <h2 class="text-lg font-semibold text-[var(--md-on-surface)]">Sorteos compatibles</h2>
+            <ul class="list-disc list-inside text-sm space-y-1 text-[var(--md-on-surface-variant)]">
+              <li><strong class="text-[var(--md-on-surface)]">Lotería Nacional:</strong> Premios mayores, extracciones, aproximaciones, centenas, pedrea y reintegros.</li>
+              <li><strong class="text-[var(--md-on-surface)]">La Primitiva + El Joker:</strong> Combinación de 6 números, complementario, reintegro y código Joker de 7 cifras.</li>
+              <li><strong class="text-[var(--md-on-surface)]">Bonoloto:</strong> Sorteos diarios con 6 números, complementario y reintegro.</li>
+              <li><strong class="text-[var(--md-on-surface)]">Euromillones + El Millón:</strong> 5 números, 2 estrellas y comprobación del código de El Millón.</li>
+              <li><strong class="text-[var(--md-on-surface)]">El Gordo de la Primitiva:</strong> 5 números y número clave de los domingos.</li>
+              <li><strong class="text-[var(--md-on-surface)]">EuroDreams:</strong> 6 números y número Sueño con cálculo de premios vitalicios y categorías menores.</li>
             </ul>
           </section>
 
-          <section class="space-y-2">
-            <h2 class="text-lg font-semibold">Guía rápida y preguntas frecuentes</h2>
-            <p class="text-sm text-neutral-700 dark:text-neutral-300">
+          <section class="rounded-[24px] bg-[var(--md-surface-container-low)] md-card-border p-6 space-y-2">
+            <h2 class="text-lg font-semibold text-[var(--md-on-surface)]">Guía rápida y preguntas frecuentes</h2>
+            <p class="text-sm text-[var(--md-on-surface-variant)]">
               Selecciona el sorteo y la fecha, introduce tu combinación o número de décimo y obtén el desglose inmediato. Puedes guardar tus jugadas habituales en «Mis Boletos» y comprobarlas todas con un solo clic.
             </p>
           </section>
         </main>
 
-        <footer class="border-t border-neutral-200 dark:border-neutral-800 px-4 py-6">
-          <div class="mx-auto max-w-6xl flex flex-wrap items-center justify-between gap-4 text-xs text-neutral-600 dark:text-neutral-400">
+        <footer class="border-t border-[var(--md-outline-variant)]/40 px-4 py-6">
+          <div class="mx-auto max-w-6xl flex flex-wrap items-center justify-between gap-4 text-xs text-[var(--md-on-surface-variant)]">
             <p>
               Los resultados mostrados son meramente informativos. El único documento válido para el cobro de premios es la lista oficial publicada por Loterías y Apuestas del Estado (SELAE).
             </p>
-            <a href="https://ko-fi.com/U1D02BMLEE" target="_blank" rel="noopener noreferrer" class="font-semibold underline">
+            <a href="https://ko-fi.com/U1D02BMLEE" target="_blank" rel="noopener noreferrer" class="font-semibold underline text-[var(--md-primary)]">
               Donación
             </a>
           </div>

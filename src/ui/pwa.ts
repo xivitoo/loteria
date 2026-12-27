@@ -8,20 +8,28 @@ interface BeforeInstallPromptEvent extends Event {
 export function registerServiceWorker(): void {
   if (!('serviceWorker' in navigator)) return;
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {
+    navigator.serviceWorker.register('./loteria-sw.js').catch(() => {
       // Registro silencioso en entornos sin soporte SW
     });
   });
 }
 
-export function initPWAInstall(container: HTMLElement | null): void {
-  if (!container) return;
+export function initPWAInstall(
+  container: HTMLElement | null,
+  railContainer: HTMLElement | null = null,
+): void {
+  if (!container && !railContainer) return;
+
+  const clearSlots = () => {
+    if (container) container.innerHTML = '';
+    if (railContainer) railContainer.innerHTML = '';
+  };
 
   const isStandalone =
     window.matchMedia('(display-mode: standalone)').matches ||
     (window.navigator as unknown as {standalone?: boolean}).standalone === true;
   if (isStandalone) {
-    container.innerHTML = '';
+    clearSlots();
     return;
   }
 
@@ -29,46 +37,86 @@ export function initPWAInstall(container: HTMLElement | null): void {
   const userAgent = window.navigator.userAgent.toLowerCase();
   const isIOS = /iphone|ipad|ipod/.test(userAgent);
 
+  const triggerPrompt = async () => {
+    if (!deferredPrompt) return;
+    await deferredPrompt.prompt();
+    const choice = await deferredPrompt.userChoice;
+    if (choice.outcome === 'accepted') {
+      deferredPrompt = null;
+      clearSlots();
+    }
+  };
+
   const renderInstallButton = () => {
     if (deferredPrompt) {
-      container.innerHTML = `
-        <button
-          type="button"
-          data-pwa-install
-          class="min-h-[44px] inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-semibold bg-neutral-950 text-white hover:bg-neutral-800 dark:bg-neutral-100 dark:text-neutral-950 dark:hover:bg-neutral-200 transition-colors whitespace-nowrap shrink-0"
-        >
-          ${ICONS.download}
-          <span>Instalar App</span>
-        </button>
-      `;
-      container.querySelector('[data-pwa-install]')?.addEventListener('click', async () => {
-        if (!deferredPrompt) return;
-        await deferredPrompt.prompt();
-        const choice = await deferredPrompt.userChoice;
-        if (choice.outcome === 'accepted') {
-          deferredPrompt = null;
-          container.innerHTML = '';
-        }
-      });
+      if (container) {
+        container.innerHTML = `
+          <button
+            type="button"
+            data-pwa-install
+            aria-label="Instalar aplicación"
+            title="Instalar aplicación"
+            class="min-h-[44px] inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-full text-xs font-semibold bg-[var(--md-secondary-container)] text-[var(--md-on-secondary-container)] hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] md-transition whitespace-nowrap shrink-0"
+          >
+            ${ICONS.download}
+            <span class="hidden sm:inline">Instalar App</span>
+          </button>
+        `;
+        container.querySelector('[data-pwa-install]')?.addEventListener('click', triggerPrompt);
+      }
+
+      if (railContainer) {
+        railContainer.innerHTML = `
+          <button
+            type="button"
+            data-pwa-install
+            aria-label="Instalar aplicación"
+            title="Instalar aplicación"
+            class="h-11 w-11 inline-flex items-center justify-center rounded-full bg-[var(--md-secondary-container)] text-[var(--md-on-secondary-container)] hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] md-transition"
+          >
+            ${ICONS.download}
+          </button>
+        `;
+        railContainer.querySelector('[data-pwa-install]')?.addEventListener('click', triggerPrompt);
+      }
       return;
     }
 
     if (isIOS) {
-      container.innerHTML = `
-        <button
-          type="button"
-          data-ios-install
-          class="min-h-[44px] inline-flex items-center gap-2 px-3.5 py-2 rounded-lg text-xs font-medium border border-neutral-200 dark:border-neutral-800 text-neutral-800 dark:text-neutral-200 hover:bg-neutral-100 dark:hover:bg-neutral-800 transition-colors whitespace-nowrap shrink-0"
-        >
-          ${ICONS.download}
-          <span>Instalar en iOS</span>
-        </button>
-      `;
-      container.querySelector('[data-ios-install]')?.addEventListener('click', showIOSGuideModal);
+      if (container) {
+        container.innerHTML = `
+          <button
+            type="button"
+            data-ios-install
+            aria-label="Cómo instalar en iOS"
+            title="Cómo instalar en iOS"
+            class="min-h-[44px] inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-full md-card-border bg-[var(--md-surface-container)] text-xs font-semibold text-[var(--md-on-surface)] hover:bg-[var(--md-surface-container-high)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] md-transition whitespace-nowrap shrink-0"
+          >
+            ${ICONS.download}
+            <span class="hidden sm:inline">Instalar</span>
+          </button>
+        `;
+        container.querySelector('[data-ios-install]')?.addEventListener('click', showIOSGuideModal);
+      }
+
+      if (railContainer) {
+        railContainer.innerHTML = `
+          <button
+            type="button"
+            data-ios-install
+            aria-label="Cómo instalar en iOS"
+            title="Cómo instalar en iOS"
+            class="h-11 w-11 inline-flex items-center justify-center rounded-full bg-[var(--md-surface-container)] text-[var(--md-on-surface)] hover:bg-[var(--md-surface-container-high)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] md-transition"
+          >
+            ${ICONS.download}
+          </button>
+        `;
+        railContainer.querySelector('[data-ios-install]')?.addEventListener('click', showIOSGuideModal);
+      }
       return;
     }
 
-    container.innerHTML = '';
+    clearSlots();
   };
 
   const showIOSGuideModal = () => {
@@ -81,40 +129,58 @@ export function initPWAInstall(container: HTMLElement | null): void {
     modal.setAttribute('aria-modal', 'true');
     modal.setAttribute('aria-labelledby', 'ios-guide-title');
     modal.className =
-      'fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-4';
+      'fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-[var(--md-scrim)] backdrop-blur-sm sm:p-4';
     modal.innerHTML = `
-      <div class="w-full max-w-sm rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-6 shadow-xl text-neutral-950 dark:text-neutral-100">
+      <div class="w-full sm:max-w-md rounded-t-[28px] sm:rounded-[28px] md-card-border bg-[var(--md-surface-container-high)] p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] text-[var(--md-on-surface)] shadow-md">
+        <div class="mx-auto mb-4 h-1 w-9 rounded-full bg-[var(--md-outline-variant)] sm:hidden" aria-hidden="true"></div>
         <div class="flex items-start justify-between gap-3">
-          <h3 id="ios-guide-title" class="text-base font-semibold">Instalar en iPhone / iPad</h3>
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-[var(--md-secondary-container)] text-[var(--md-on-secondary-container)]">
+              ${ICONS.download}
+            </div>
+            <h3 id="ios-guide-title" class="text-base font-bold text-[var(--md-on-surface)]">
+              Instalar en iPhone / iPad
+            </h3>
+          </div>
           <button
             type="button"
             data-close-ios
             aria-label="Cerrar instrucciones"
-            class="min-h-[44px] min-w-[44px] -mt-2 -mr-2 flex items-center justify-center rounded-lg text-neutral-500 hover:bg-neutral-100 dark:hover:bg-neutral-800"
+            class="min-h-[44px] min-w-[44px] -mt-1 -mr-1 flex items-center justify-center rounded-full text-[var(--md-on-surface-variant)] hover:bg-[var(--md-surface-container-highest)] hover:text-[var(--md-on-surface)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] md-transition shrink-0"
           >
             ${ICONS.close}
           </button>
         </div>
-        <ol class="mt-3 space-y-2 text-sm text-neutral-600 dark:text-neutral-300 list-decimal list-inside">
-          <li>Pulsa el botón <strong>Compartir</strong> en la barra inferior de Safari.</li>
-          <li>Desliza y selecciona <strong>Añadir a pantalla de inicio</strong>.</li>
-          <li>Confirma pulsando <strong>Añadir</strong> para usarla sin conexión.</li>
+        <ol class="mt-4 space-y-2.5 text-sm leading-relaxed text-[var(--md-on-surface-variant)] list-decimal list-inside">
+          <li>Pulsa el botón <strong class="text-[var(--md-on-surface)]">Compartir</strong> en la barra inferior de Safari.</li>
+          <li>Desliza y selecciona <strong class="text-[var(--md-on-surface)]">Añadir a pantalla de inicio</strong>.</li>
+          <li>Confirma pulsando <strong class="text-[var(--md-on-surface)]">Añadir</strong> para usarla sin conexión.</li>
         </ol>
         <button
           type="button"
           data-close-ios
-          class="mt-5 w-full min-h-[44px] rounded-lg bg-neutral-950 text-white dark:bg-neutral-100 dark:text-neutral-950 text-sm font-medium hover:opacity-90 transition-opacity"
+          class="mt-6 w-full min-h-[48px] rounded-full bg-[var(--md-primary)] text-[var(--md-on-primary)] text-sm font-semibold hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--md-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--md-surface-container-high)] md-transition"
         >
           Entendido
         </button>
       </div>
     `;
+
+    const closeModal = () => {
+      document.removeEventListener('keydown', onKeyDown);
+      modal.remove();
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeModal();
+    };
+
     modal.querySelectorAll('[data-close-ios]').forEach((btn) => {
-      btn.addEventListener('click', () => modal.remove());
+      btn.addEventListener('click', closeModal);
     });
     modal.addEventListener('click', (e) => {
-      if (e.target === modal) modal.remove();
+      if (e.target === modal) closeModal();
     });
+    document.addEventListener('keydown', onKeyDown);
     document.body.appendChild(modal);
   };
 
@@ -126,7 +192,7 @@ export function initPWAInstall(container: HTMLElement | null): void {
 
   window.addEventListener('appinstalled', () => {
     deferredPrompt = null;
-    container.innerHTML = '';
+    clearSlots();
   });
 
   renderInstallButton();
@@ -142,7 +208,7 @@ export function initOfflineIndicator(container: HTMLElement | null): void {
     } else {
       container.classList.remove('hidden');
       container.innerHTML = `
-        <div class="inline-flex items-center gap-2 rounded-lg border border-amber-300 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/60 px-3 py-1.5 text-xs font-medium text-amber-900 dark:text-amber-200">
+        <div role="status" class="inline-flex items-center gap-2 rounded-2xl bg-[var(--md-warning-container)] text-[var(--md-on-warning-container)] px-4 py-2.5 text-xs font-semibold">
           ${ICONS.wifiOff}
           <span>Modo sin conexión · Usando datos guardados localmente</span>
         </div>

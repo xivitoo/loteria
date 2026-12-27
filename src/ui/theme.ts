@@ -1,4 +1,8 @@
-const THEME_STORAGE_KEY = 'xiviot_loteria_theme';
+const THEME_STORAGE_KEY = 'xiviot-theme';
+const LEGACY_THEME_STORAGE_KEY = 'xiviot_loteria_theme';
+
+export const THEME_COLOR_LIGHT = '#f4fbf9';
+export const THEME_COLOR_DARK = '#0e1514';
 
 export type ThemeMode = 'light' | 'dark';
 
@@ -7,6 +11,11 @@ export function getInitialTheme(): ThemeMode {
     const saved = localStorage.getItem(THEME_STORAGE_KEY);
     if (saved === 'light' || saved === 'dark') {
       return saved;
+    }
+    const legacy = localStorage.getItem(LEGACY_THEME_STORAGE_KEY);
+    if (legacy === 'light' || legacy === 'dark') {
+      localStorage.setItem(THEME_STORAGE_KEY, legacy);
+      return legacy;
     }
   } catch {
     // Fallback to media query
@@ -23,7 +32,7 @@ export function applyTheme(theme: ThemeMode, persist = true): void {
   }
   const metaTheme = document.querySelector('meta[name="theme-color"]');
   if (metaTheme) {
-    metaTheme.setAttribute('content', theme === 'dark' ? '#0f0f0f' : '#fafafa');
+    metaTheme.setAttribute('content', theme === 'dark' ? THEME_COLOR_DARK : THEME_COLOR_LIGHT);
   }
   if (persist) {
     try {
