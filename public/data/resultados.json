@@ -1,5 +1,5 @@
 {
-  "ultimaActualizacion": "2026-12-30T20:23:44.639Z",
+  "ultimaActualizacion": "2026-12-31T01:19:09.509Z",
   "LNAC": [
     {
       "id_sorteo": "cg-LNAC-2026-12-24",
@@ -1417,75 +1417,68 @@
       "complementario": 22,
       "reintegro": 1,
       "joker": "7811044"
-    },
-    {
-      "id_sorteo": "cg-LAPR-2026-11-30",
-      "fecha_sorteo": "2026-11-30 21:30:00",
-      "dia_semana": "Lunes",
-      "bote": 6200000,
-      "numeros": [
-        8,
-        16,
-        19,
-        24,
-        30,
-        36
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "Especial (6+R)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "1 (6)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 3,
-          "tipo": "2 (5+C)",
-          "ganadores": 3,
-          "premio": 36325.97
-        },
-        {
-          "categoria": 4,
-          "tipo": "3 (5)",
-          "ganadores": 129,
-          "premio": 1548.78
-        },
-        {
-          "categoria": 5,
-          "tipo": "4 (4)",
-          "ganadores": 6373,
-          "premio": 45.6
-        },
-        {
-          "categoria": 6,
-          "tipo": "5 (3)",
-          "ganadores": 111874,
-          "premio": 8
-        },
-        {
-          "categoria": 7,
-          "tipo": "Reintegro",
-          "ganadores": 573050,
-          "premio": 1
-        }
-      ],
-      "complementario": 39,
-      "reintegro": 2,
-      "joker": "5314816"
     }
   ],
   "BONO": [
     {
-      "id_sorteo": "1333101363",
+      "id_sorteo": "cg-BONO-2026-12-30",
+      "fecha_sorteo": "2026-12-30 21:30:00",
+      "dia_semana": "Miércoles",
+      "bote": 1500000,
+      "numeros": [
+        2,
+        8,
+        15,
+        20,
+        28,
+        48
+      ],
+      "escrutinio": [
+        {
+          "categoria": 1,
+          "tipo": "1 (6)",
+          "ganadores": 2,
+          "premio": 842597.92
+        },
+        {
+          "categoria": 2,
+          "tipo": "2 (5+C)",
+          "ganadores": 2,
+          "premio": 92188.85
+        },
+        {
+          "categoria": 3,
+          "tipo": "3 (5)",
+          "ganadores": 124,
+          "premio": 743.46
+        },
+        {
+          "categoria": 4,
+          "tipo": "4 (4)",
+          "ganadores": 6520,
+          "premio": 21.21
+        },
+        {
+          "categoria": 5,
+          "tipo": "5 (3)",
+          "ganadores": 111357,
+          "premio": 4
+        },
+        {
+          "categoria": 6,
+          "tipo": "Reintegro",
+          "ganadores": 606162,
+          "premio": 0.5
+        }
+      ],
+      "complementario": 16,
+      "reintegro": 0
+    },
+    {
+      "id_sorteo": "cg-BONO-2026-12-29",
       "fecha_sorteo": "2026-12-29 21:30:00",
       "dia_semana": "Martes",
-      "bote": 717113,
+      "bote": 1000000,
       "numeros": [
         5,
         20,
@@ -1497,31 +1490,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 73,
-          "premio": 3444
+          "premio": 3444.91
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 4471,
-          "premio": 28
+          "premio": 28.12
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 86420,
           "premio": 4
         },
@@ -1529,17 +1522,17 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 525856,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 43,
       "reintegro": 7
     },
     {
-      "id_sorteo": "1333001362",
+      "id_sorteo": "cg-BONO-2026-12-28",
       "fecha_sorteo": "2026-12-28 21:30:00",
       "dia_semana": "Lunes",
-      "bote": 308499,
+      "bote": 600000,
       "numeros": [
         21,
         31,
@@ -1551,31 +1544,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 1,
-          "premio": 148587
+          "premio": 148587.14
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 59,
-          "premio": 1259
+          "premio": 1259.21
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 3290,
-          "premio": 33
+          "premio": 33.87
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 68060,
           "premio": 4
         },
@@ -1583,14 +1576,14 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 452506,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 2,
       "reintegro": 2
     },
     {
-      "id_sorteo": "1332901361",
+      "id_sorteo": "cg-BONO-2026-12-27",
       "fecha_sorteo": "2026-12-27 21:30:00",
       "dia_semana": "Domingo",
       "numeros": [
@@ -1604,31 +1597,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 88,
-          "premio": 1912
+          "premio": 1912.19
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 4533,
-          "premio": 18
+          "premio": 18.56
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 76118,
           "premio": 4
         },
@@ -1636,14 +1629,14 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 384282,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 12,
       "reintegro": 8
     },
     {
-      "id_sorteo": "1332801360",
+      "id_sorteo": "cg-BONO-2026-12-26",
       "fecha_sorteo": "2026-12-26 21:30:00",
       "dia_semana": "Sábado",
       "numeros": [
@@ -1657,31 +1650,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 1,
-          "premio": 393985
+          "premio": 393985.58
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 1,
-          "premio": 143267
+          "premio": 143267.49
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 72,
-          "premio": 994
+          "premio": 994.91
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 3860,
-          "premio": 27
+          "premio": 27.84
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 72391,
           "premio": 4
         },
@@ -1689,17 +1682,17 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 445931,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 5,
       "reintegro": 9
     },
     {
-      "id_sorteo": "1332701359",
+      "id_sorteo": "cg-BONO-2026-12-25",
       "fecha_sorteo": "2026-12-25 21:30:00",
       "dia_semana": "Viernes",
-      "bote": 1692995,
+      "bote": 1900000,
       "numeros": [
         13,
         17,
@@ -1711,31 +1704,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 1,
-          "premio": 1994326
+          "premio": 1994326.63
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 1,
-          "premio": 109574
+          "premio": 109574.91
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 83,
-          "premio": 660
+          "premio": 660.09
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 3891,
-          "premio": 21
+          "premio": 21.12
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 67396,
           "premio": 4
         },
@@ -1743,17 +1736,17 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 365476,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 20,
       "reintegro": 7
     },
     {
-      "id_sorteo": "1332601358",
+      "id_sorteo": "cg-BONO-2026-12-24",
       "fecha_sorteo": "2026-12-24 21:30:00",
       "dia_semana": "Jueves",
-      "bote": 1263621,
+      "bote": 1600000,
       "numeros": [
         4,
         13,
@@ -1765,31 +1758,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 81,
-          "premio": 2891
+          "premio": 2891.41
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 4967,
-          "premio": 23
+          "premio": 23.58
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 91471,
           "premio": 4
         },
@@ -1797,17 +1790,17 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 508116,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 38,
       "reintegro": 4
     },
     {
-      "id_sorteo": "1332501357",
+      "id_sorteo": "cg-BONO-2026-12-23",
       "fecha_sorteo": "2026-12-23 21:30:00",
       "dia_semana": "Miércoles",
-      "bote": 753255,
+      "bote": 1100000,
       "numeros": [
         13,
         27,
@@ -1819,31 +1812,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 2,
-          "premio": 92793
+          "premio": 92793.96
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 108,
-          "premio": 859
+          "premio": 859.2
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 5349,
-          "premio": 26
+          "premio": 26.02
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 97137,
           "premio": 4
         },
@@ -1851,17 +1844,17 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 587674,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 49,
       "reintegro": 0
     },
     {
-      "id_sorteo": "1332401356",
+      "id_sorteo": "cg-BONO-2026-12-22",
       "fecha_sorteo": "2026-12-22 21:30:00",
       "dia_semana": "Martes",
-      "bote": 327935,
+      "bote": 600000,
       "numeros": [
         2,
         19,
@@ -1873,31 +1866,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 2,
-          "premio": 77330
+          "premio": 77330.78
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 67,
-          "premio": 1154
+          "premio": 1154.19
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 3993,
-          "premio": 29
+          "premio": 29.05
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 76732,
           "premio": 4
         },
@@ -1905,14 +1898,14 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 480767,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 20,
       "reintegro": 8
     },
     {
-      "id_sorteo": "1332301355",
+      "id_sorteo": "cg-BONO-2026-12-21",
       "fecha_sorteo": "2026-12-21 21:30:00",
       "dia_semana": "Lunes",
       "numeros": [
@@ -1926,31 +1919,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 2,
-          "premio": 59624
+          "premio": 59624.7
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 86,
-          "premio": 693
+          "premio": 693.31
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 4540,
-          "premio": 19
+          "premio": 19.7
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 77618,
           "premio": 4
         },
@@ -1958,17 +1951,17 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 401793,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 5,
       "reintegro": 4
     },
     {
-      "id_sorteo": "1332201354",
+      "id_sorteo": "cg-BONO-2026-12-20",
       "fecha_sorteo": "2026-12-20 21:30:00",
       "dia_semana": "Domingo",
-      "bote": 1701617,
+      "bote": 2000000,
       "numeros": [
         18,
         25,
@@ -1980,31 +1973,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 1,
-          "premio": 2102578
+          "premio": 2102578.68
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 2,
-          "premio": 72902
+          "premio": 72902.06
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 88,
-          "premio": 828
+          "premio": 828.43
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 4156,
-          "premio": 26
+          "premio": 26.31
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 77785,
           "premio": 4
         },
@@ -2012,17 +2005,17 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 460736,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 5,
       "reintegro": 4
     },
     {
-      "id_sorteo": "1332101353",
+      "id_sorteo": "cg-BONO-2026-12-19",
       "fecha_sorteo": "2026-12-19 21:30:00",
       "dia_semana": "Sábado",
-      "bote": 1281235,
+      "bote": 1600000,
       "numeros": [
         5,
         8,
@@ -2034,31 +2027,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 3,
-          "premio": 50955
+          "premio": 50955.34
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 115,
-          "premio": 664
+          "premio": 664.63
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 5730,
-          "premio": 20
+          "premio": 20.01
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 100280,
           "premio": 4
         },
@@ -2066,17 +2059,17 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 518307,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 47,
       "reintegro": 6
     },
     {
-      "id_sorteo": "1332001352",
+      "id_sorteo": "cg-BONO-2026-12-18",
       "fecha_sorteo": "2026-12-18 21:30:00",
       "dia_semana": "Viernes",
-      "bote": 799307,
+      "bote": 1000000,
       "numeros": [
         28,
         30,
@@ -2088,31 +2081,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 79,
-          "premio": 3327
+          "premio": 3327.47
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 4322,
-          "premio": 30
+          "premio": 30.41
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 84538,
           "premio": 4
         },
@@ -2120,17 +2113,17 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 539550,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 49,
       "reintegro": 2
     },
     {
-      "id_sorteo": "1331901351",
+      "id_sorteo": "cg-BONO-2026-12-17",
       "fecha_sorteo": "2026-12-17 21:30:00",
       "dia_semana": "Jueves",
-      "bote": 398575,
+      "bote": 600000,
       "numeros": [
         10,
         15,
@@ -2142,31 +2135,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 86,
-          "premio": 2541
+          "premio": 2541.64
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 4193,
-          "premio": 26
+          "premio": 26.06
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 80576,
           "premio": 4
         },
@@ -2174,14 +2167,14 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 467040,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 14,
       "reintegro": 0
     },
     {
-      "id_sorteo": "1331801350",
+      "id_sorteo": "cg-BONO-2026-12-16",
       "fecha_sorteo": "2026-12-16 21:30:00",
       "dia_semana": "Miércoles",
       "numeros": [
@@ -2195,31 +2188,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 0,
           "premio": 0
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 2,
-          "premio": 72468
+          "premio": 72468.29
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 65,
-          "premio": 1114
+          "premio": 1114.9
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 4159,
-          "premio": 26
+          "premio": 26.14
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 81309,
           "premio": 4
         },
@@ -2227,17 +2220,17 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 467248,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 47,
       "reintegro": 9
     },
     {
-      "id_sorteo": "1331701349",
+      "id_sorteo": "cg-BONO-2026-12-15",
       "fecha_sorteo": "2026-12-15 21:30:00",
       "dia_semana": "Martes",
-      "bote": 352632,
+      "bote": 600000,
       "numeros": [
         13,
         19,
@@ -2249,31 +2242,31 @@
       "escrutinio": [
         {
           "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
+          "tipo": "1 (6)",
           "ganadores": 2,
-          "premio": 371075
+          "premio": 371075.9
         },
         {
           "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
+          "tipo": "2 (5+C)",
           "ganadores": 2,
-          "premio": 70821
+          "premio": 70821.64
         },
         {
           "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
+          "tipo": "3 (5)",
           "ganadores": 91,
-          "premio": 778
+          "premio": 778.26
         },
         {
           "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
+          "tipo": "4 (4)",
           "ganadores": 5174,
-          "premio": 20
+          "premio": 20.53
         },
         {
           "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
+          "tipo": "5 (3)",
           "ganadores": 86932,
           "premio": 4
         },
@@ -2281,818 +2274,11 @@
           "categoria": 6,
           "tipo": "Reintegro",
           "ganadores": 468354,
-          "premio": 0
+          "premio": 0.5
         }
       ],
       "complementario": 43,
       "reintegro": 2
-    },
-    {
-      "id_sorteo": "1331601348",
-      "fecha_sorteo": "2026-12-14 21:30:00",
-      "dia_semana": "Lunes",
-      "numeros": [
-        11,
-        18,
-        25,
-        31,
-        40,
-        49
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 3,
-          "premio": 42743
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 60,
-          "premio": 1068
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 3801,
-          "premio": 25
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 70245,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 411736,
-          "premio": 0
-        }
-      ],
-      "complementario": 20,
-      "reintegro": 6
-    },
-    {
-      "id_sorteo": "1331501347",
-      "fecha_sorteo": "2026-12-13 21:30:00",
-      "dia_semana": "Domingo",
-      "bote": 1699434,
-      "numeros": [
-        3,
-        19,
-        25,
-        32,
-        35,
-        39
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 1,
-          "premio": 2089722
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 2,
-          "premio": 70961
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 68,
-          "premio": 1043
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 4078,
-          "premio": 26
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 76283,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 449296,
-          "premio": 0
-        }
-      ],
-      "complementario": 22,
-      "reintegro": 3
-    },
-    {
-      "id_sorteo": "1331401346",
-      "fecha_sorteo": "2026-12-12 21:30:00",
-      "dia_semana": "Sábado",
-      "bote": 1252379,
-      "numeros": [
-        2,
-        6,
-        25,
-        36,
-        39,
-        44
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 2,
-          "premio": 81282
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 94,
-          "premio": 864
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 4533,
-          "premio": 26
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 85102,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 514933,
-          "premio": 0
-        }
-      ],
-      "complementario": 5,
-      "reintegro": 2
-    },
-    {
-      "id_sorteo": "1331301345",
-      "fecha_sorteo": "2026-12-11 21:30:00",
-      "dia_semana": "Viernes",
-      "bote": 796692,
-      "numeros": [
-        10,
-        17,
-        22,
-        30,
-        37,
-        47
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 3,
-          "premio": 55234
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 97,
-          "premio": 854
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 5142,
-          "premio": 24
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 97196,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 541327,
-          "premio": 0
-        }
-      ],
-      "complementario": 16,
-      "reintegro": 6
-    },
-    {
-      "id_sorteo": "1331201344",
-      "fecha_sorteo": "2026-12-10 21:30:00",
-      "dia_semana": "Jueves",
-      "bote": 417131,
-      "numeros": [
-        1,
-        3,
-        4,
-        12,
-        25,
-        31
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 3,
-          "premio": 46007
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 130,
-          "premio": 530
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 5836,
-          "premio": 17
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 97890,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 481351,
-          "premio": 0
-        }
-      ],
-      "complementario": 40,
-      "reintegro": 9
-    },
-    {
-      "id_sorteo": "1331101343",
-      "fecha_sorteo": "2026-12-09 21:30:00",
-      "dia_semana": "Miércoles",
-      "numeros": [
-        2,
-        3,
-        17,
-        28,
-        40,
-        46
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 1,
-          "premio": 151684
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 100,
-          "premio": 758
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 4158,
-          "premio": 27
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 77883,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 475595,
-          "premio": 0
-        }
-      ],
-      "complementario": 33,
-      "reintegro": 5
-    },
-    {
-      "id_sorteo": "1331001342",
-      "fecha_sorteo": "2026-12-08 21:30:00",
-      "dia_semana": "Martes",
-      "bote": 704576,
-      "numeros": [
-        8,
-        9,
-        24,
-        29,
-        41,
-        49
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 1,
-          "premio": 1023238
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 75,
-          "premio": 2317
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 3487,
-          "premio": 24
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 63653,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 372106,
-          "premio": 0
-        }
-      ],
-      "complementario": 1,
-      "reintegro": 5
-    },
-    {
-      "id_sorteo": "1330901341",
-      "fecha_sorteo": "2026-12-07 21:30:00",
-      "dia_semana": "Lunes",
-      "bote": 350190,
-      "numeros": [
-        3,
-        24,
-        25,
-        37,
-        39,
-        40
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 49,
-          "premio": 3944
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 3541,
-          "premio": 27
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 67361,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 406101,
-          "premio": 0
-        }
-      ],
-      "complementario": 49,
-      "reintegro": 8
-    },
-    {
-      "id_sorteo": "1330801340",
-      "fecha_sorteo": "2026-12-06 21:30:00",
-      "dia_semana": "Domingo",
-      "numeros": [
-        22,
-        28,
-        32,
-        33,
-        40,
-        43
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 1,
-          "premio": 127342
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 53,
-          "premio": 1201
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 3037,
-          "premio": 31
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 60841,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 391168,
-          "premio": 0
-        }
-      ],
-      "complementario": 25,
-      "reintegro": 0
-    },
-    {
-      "id_sorteo": "1330701339",
-      "fecha_sorteo": "2026-12-05 21:30:00",
-      "dia_semana": "Sábado",
-      "bote": 2622542,
-      "numeros": [
-        3,
-        8,
-        17,
-        31,
-        42,
-        44
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 1,
-          "premio": 3128541
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 102,
-          "premio": 2705
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 5388,
-          "premio": 25
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 101387,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 593091,
-          "premio": 0
-        }
-      ],
-      "complementario": 27,
-      "reintegro": 8
-    },
-    {
-      "id_sorteo": "1330601338",
-      "fecha_sorteo": "2026-12-04 21:30:00",
-      "dia_semana": "Viernes",
-      "bote": 2091471,
-      "numeros": [
-        8,
-        16,
-        24,
-        25,
-        30,
-        35
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 1,
-          "premio": 193116
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 104,
-          "premio": 928
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 6175,
-          "premio": 23
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 111588,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 630350,
-          "premio": 0
-        }
-      ],
-      "complementario": 27,
-      "reintegro": 8
-    },
-    {
-      "id_sorteo": "1330501337",
-      "fecha_sorteo": "2026-12-03 21:30:00",
-      "dia_semana": "Jueves",
-      "bote": 1643152,
-      "numeros": [
-        3,
-        13,
-        15,
-        18,
-        45,
-        46
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 5,
-          "premio": 32605
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 126,
-          "premio": 646
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 6210,
-          "premio": 19
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 109164,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 554312,
-          "premio": 0
-        }
-      ],
-      "complementario": 24,
-      "reintegro": 5
-    },
-    {
-      "id_sorteo": "1330401336",
-      "fecha_sorteo": "2026-12-02 21:30:00",
-      "dia_semana": "Miércoles",
-      "bote": 1158022,
-      "numeros": [
-        22,
-        25,
-        33,
-        36,
-        39,
-        49
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 1,
-          "premio": 176410
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 85,
-          "premio": 1037
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 5192,
-          "premio": 25
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 101532,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 575269,
-          "premio": 0
-        }
-      ],
-      "complementario": 9,
-      "reintegro": 0
-    },
-    {
-      "id_sorteo": "1330301335",
-      "fecha_sorteo": "2026-12-01 21:30:00",
-      "dia_semana": "Martes",
-      "bote": 722511,
-      "numeros": [
-        5,
-        12,
-        16,
-        20,
-        29,
-        47
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 3,
-          "premio": 52789
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 92,
-          "premio": 860
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 4949,
-          "premio": 24
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 89940,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 515031,
-          "premio": 0
-        }
-      ],
-      "complementario": 24,
-      "reintegro": 0
-    },
-    {
-      "id_sorteo": "1330201334",
-      "fecha_sorteo": "2026-11-30 21:30:00",
-      "dia_semana": "Lunes",
-      "bote": 333895,
-      "numeros": [
-        4,
-        19,
-        22,
-        32,
-        35,
-        45
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1ª (6 Aciertos)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2ª (5 Aciertos + C)",
-          "ganadores": 1,
-          "premio": 141314
-        },
-        {
-          "categoria": 3,
-          "tipo": "3ª (5 Aciertos)",
-          "ganadores": 58,
-          "premio": 1218
-        },
-        {
-          "categoria": 4,
-          "tipo": "4ª (4 Aciertos)",
-          "ganadores": 3768,
-          "premio": 28
-        },
-        {
-          "categoria": 5,
-          "tipo": "5ª (3 Aciertos)",
-          "ganadores": 73713,
-          "premio": 4
-        },
-        {
-          "categoria": 6,
-          "tipo": "Reintegro",
-          "ganadores": 445952,
-          "premio": 0
-        }
-      ],
-      "complementario": 24,
-      "reintegro": 8
     }
   ],
   "EMIL": [
@@ -4678,59 +3864,6 @@
         }
       ],
       "sueno": 3
-    },
-    {
-      "id_sorteo": "cg-EDMS-2026-11-30",
-      "fecha_sorteo": "2026-11-30 21:30:00",
-      "dia_semana": "Lunes",
-      "bote": 50000,
-      "numeros": [
-        2,
-        23,
-        27,
-        30,
-        36,
-        37
-      ],
-      "escrutinio": [
-        {
-          "categoria": 1,
-          "tipo": "1 (6 + 1)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 2,
-          "tipo": "2 (6 + 0)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 3,
-          "tipo": "3 (5 + 0)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 4,
-          "tipo": "4 (4 + 0)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 5,
-          "tipo": "5 (3 + 0)",
-          "ganadores": 0,
-          "premio": 0
-        },
-        {
-          "categoria": 6,
-          "tipo": "6 (2 + 0)",
-          "ganadores": 0,
-          "premio": 0
-        }
-      ],
-      "sueno": 5
     }
   ]
 }
